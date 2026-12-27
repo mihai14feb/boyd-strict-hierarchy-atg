@@ -1,54 +1,71 @@
-# Transcendence Separation for Boyd's Strict Hierarchy of Mahler Measures via Arithmetic Tensor Geometry
+# Boyd's Strict Hierarchy of Mahler Measures via Arithmetic Tensor Geometry
 
-This repository contains a paper proof (Revision 2.1) of a transcendence-level strengthening of **Boyd's Strict Hierarchy Conjecture** for multivariable logarithmic Mahler measures, building on OpenAI's December 2026 Arithmetic Tensor Geometry (ATG) framework ([`openai/math`](https://github.com/openai/math), Apache 2.0).
+For an integer $n \ge 1$ let
+$$L_n := \left\lbrace m(P) : P \in \mathbb{Z}[x_1, \dots, x_n] \setminus \lbrace0\rbrace \right\rbrace \subset \mathbb{R}, \qquad m(P) = \int_{[0, 1]^n} \log |P(e^{2\pi i \theta_1}, \dots, e^{2\pi i \theta_n})|\, d\theta,$$
+and let $P_n(x_1, \dots, x_n, y) := y \prod_{j=1}^n (1 + x_j) + \prod_{j=1}^n (1 - x_j)$ (Lalín's polynomial, $n + 1$ variables).
 
-For an integer $n \ge 1$, let
-$$L_n := \left\lbrace m(P) : P \in \mathbb{Z}[x_1, \dots, x_n] \setminus \lbrace0\rbrace \right\rbrace \subset \mathbb{R}, \qquad F_n := \overline{\mathbb{Q}}(\pi, L_n) \subset \mathbb{C},$$
-where $m(P) = \int_{[0, 1]^n} \log |P(e^{2\pi i \theta_1}, \dots, e^{2\pi i \theta_n})|\, d\theta_1 \cdots d\theta_n$. Define Lalín's $(n+1)$-variable integer polynomial
-$$P_n(x_1, \dots, x_n, y) := y \prod_{j=1}^n (1 + x_j) + \prod_{j=1}^n (1 - x_j) \in \mathbb{Z}[x_1, \dots, x_n, y] \setminus \lbrace0\rbrace.$$
+**Result (Lean 4).** For every $n \ge 1$, $m(P_n)$ is transcendental over $\overline{\mathbb{Q}}(\pi, L_n)$. In particular $m(P_n) \in L_{n+1} \setminus L_n$, so
+$$L_1 \subsetneq L_2 \subsetneq L_3 \subsetneq \cdots,$$
+which is **Boyd's strict hierarchy conjecture** (D. W. Boyd, 1981), stated in Google DeepMind's *Formal Conjectures* as [`MultivariableMahlerMeasure.boyd_mahler_measure_strict_hierarchy_conjecture`](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean).
 
-**Full paper proof:** [PROOF.md](PROOF.md) (Revision 2.1, including an 85-digit numerical and exact symbolic verification script in Section 5).
+The proof is formalized in Lean 4 on top of OpenAI's formalization of arithmetic tensor geometry ([`openai/math`](https://github.com/openai/math), Apache 2.0). Everything is machine-checked: `lake build Boyd` succeeds with no `sorry` and no new axioms, `#print axioms` reports only `propext`, `Classical.choice` and `Quot.sound` for all four theorems below, and `leanchecker` replays every declaration of all 29 `Boyd` modules through the kernel.
 
-**Status (27 December 2026).** Paper proof only (not refereed, not yet formalized in Lean 4). All external preprint dependencies are explicitly listed below and in the header of [PROOF.md](PROOF.md).
+**Paper:** [paper/boyd-strict-hierarchy-atg.pdf](paper/boyd-strict-hierarchy-atg.pdf). The earlier paper proof is in [PROOF.md](PROOF.md) (Revision 2.1); the Lean proof takes a different route for its Sections 2–4 (see below).
 
-## Main Results
+## Lean theorems
 
-- **Theorem 1 (Transcendence Separation of $L_n$ and $L_{n+1}$).** For every integer $n \ge 1$, the logarithmic Mahler measure $m(P_n) \in L_{n+1}$ is **transcendental** over $F_n = \overline{\mathbb{Q}}(\pi, L_n)$.
-- **Corollary 2 (Boyd's Strict Hierarchy Conjecture).** For every integer $n \ge 1$, $m(P_n) \in L_{n+1} \setminus L_n$; hence
-  $$L_1 \subsetneq L_2 \subsetneq L_3 \subsetneq \cdots \subsetneq L_n \subsetneq L_{n+1} \subsetneq \cdots$$
-  This targets `MultivariableMahlerMeasure.boyd_mahler_measure_strict_hierarchy_conjecture` in Google DeepMind's [*Formal Conjectures*](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean) (also listed on [Left to Solve](https://lefttosolve.com)).
-- **Theorem 2.1 (Dimension-to-Weight-Span Theorem for $L_n$).** For every $n \ge 1$ and every $Q \in \mathbb{Z}[x_1, \dots, x_n] \setminus \lbrace0\rbrace$, $T^{n-1} m(Q)$ (with $T = 2\pi i$) is a $\mathbb{Q}(i)$-linear combination (and $\mathbb{Q}$-linear for $n = 1$) of periods of a compatibly presented cohomology system $M_Q$ defined over $\mathbb{Q}$ whose geometric Frobenius weights all lie in $\lbrace0, 1, \dots, 2n\rbrace$.
+| Lean name | Statement |
+| :--- | :--- |
+| `Boyd.boyd_mahler_measure_strict_hierarchy_conjecture` | `1 ≤ n → intLogMahlerSet n ⊂ intLogMahlerSet (n + 1)` (the Formal Conjectures statement) |
+| `Boyd.transcendence_witness` | `m(P_n)` is transcendental over the field generated over `qbar` by `π` and `intLogMahlerSet n` |
+| `Boyd.boyd_strict_hierarchy_one` | `intLogMahlerSet 1 ⊂ intLogMahlerSet 2` (needs less of `openai/math`) |
+| `Boyd.transcendence_P1_over_F1` | `m(P_1) = 2G/π` is transcendental over the field `F1` of one-motive periods |
 
-## Small-$n$ Witness Evaluations
+The definitions `torusPoint`, `logMahlerMeasure` and `intLogMahlerSet` are copied verbatim from Formal Conjectures ([`lean/Boyd/MahlerDefs.lean`](lean/Boyd/MahlerDefs.lean), [`lean/Boyd/Statement.lean`](lean/Boyd/Statement.lean)).
 
-| $n$ | Variables | Witness $P_n$ | Exact $m(P_n)$ | Leading new special value |
-| :---: | :---: | :--- | :--- | :--- |
-| $1$ | $2$ | $(1+x_1)y + (1-x_1)$ | $\frac{2}{\pi} L(\chi_{-4}, 2) = \frac{2G}{\pi}$ | $L(\chi_{-4}, 2) = G$ |
-| $2$ | $3$ | $(1+x_1)(1+x_2)y + (1-x_1)(1-x_2)$ | $\frac{7}{\pi^2}\zeta(3)$ | $\zeta(3)$ |
-| $3$ | $4$ | $y\prod_{j=1}^3(1+x_j)+\prod_{j=1}^3(1-x_j)$ | $\frac{24}{\pi^3} L(\chi_{-4}, 4) + \frac{1}{\pi} L(\chi_{-4}, 2)$ | $L(\chi_{-4}, 4)$ |
-| $4$ | $5$ | $y\prod_{j=1}^4(1+x_j)+\prod_{j=1}^4(1-x_j)$ | $\frac{62}{\pi^4}\zeta(5) + \frac{14}{3\pi^2}\zeta(3)$ | $\zeta(5)$ |
-| $5$ | $6$ | $y\prod_{j=1}^5(1+x_j)+\prod_{j=1}^5(1-x_j)$ | $\frac{160}{\pi^5} L(\chi_{-4}, 6) + \frac{20}{\pi^3} L(\chi_{-4}, 4) + \frac{3}{4\pi} L(\chi_{-4}, 2)$ | $L(\chi_{-4}, 6)$ |
-| $6$ | $7$ | $y\prod_{j=1}^6(1+x_j)+\prod_{j=1}^6(1-x_j)$ | $\frac{381}{\pi^6}\zeta(7) + \frac{62}{\pi^4}\zeta(5) + \frac{56}{15\pi^2}\zeta(3)$ | $\zeta(7)$ |
+## How the proof works
 
-## How the Proof Works
+1. **The witness** ([`SechLaw`](lean/Boyd/SechLaw.lean), [`SechFourier`](lean/Boyd/SechFourier.lean), [`SumLaw`](lean/Boyd/SumLaw.lean), [`SechConv`](lean/Boyd/SechConv.lean), [`WitnessPn`](lean/Boyd/WitnessPn.lean), [`WitnessDecomp`](lean/Boyd/WitnessDecomp.lean)). Jensen's formula gives $m(P_n) = \mathbb{E}[\max(0, X_1 + \dots + X_n)]$ for independent $X_j$ with density $1/(\pi \cosh x)$. Their characteristic function is $\operatorname{sech}(\pi t/2)$ (from Euler's Beta integral), which gives the recursion $\mu_{n+2} = \frac{n^2 + 4x^2/\pi^2}{n(n+1)}\,\mu_n$ for the laws of the sums. From the base cases $n = 1, 2$, $m(P_n)$ is a combination of $L(\chi_{-4}, 2j+2)$ ($n$ odd) or $\zeta(2j+3)$ ($n$ even) with coefficients in $\mathbb{Q}(\pi)$, and the coefficient of the value of weight $n + 1$ is nonzero.
+2. **Mahler measures are Kontsevich–Zagier periods of bounded dimension** ([`MahlerSplit`](lean/Boyd/MahlerSplit.lean), [`Cayley`](lean/Boyd/Cayley.lean), [`RootIntegral`](lean/Boyd/RootIntegral.lean), [`Vieta`](lean/Boyd/Vieta.lean), [`RootSetSA`](lean/Boyd/RootSetSA.lean), [`RootSlices`](lean/Boyd/RootSlices.lean), [`RootChain`](lean/Boyd/RootChain.lean), [`MahlerKZ`](lean/Boyd/MahlerKZ.lean)). Jensen's formula in one variable, the Cayley substitution $s = \tan(\pi(\theta - \tfrac12))$ and $2\log^+|\alpha| = \int_1^\infty \mathbf 1[t < |\alpha|^2]\,dt/t$ write every element of $L_N$ through $\pi$ and integrals of $1/(t \prod_j (1 + s_j^2))$ over sets "at least $k$ roots with $|\alpha|^2 > t$". By Viète's formulas these sets are first-order definable; `openai/math`'s semialgebraic calculus (`sadef`) and quantifier elimination make them Kontsevich–Zagier domains in $N$ variables.
+3. **Weights** ([`KZWeight`](lean/Boyd/KZWeight.lean)). By `openai/math`'s `KZ.CellCapture`, a Kontsevich–Zagier integral in $d$ variables is a combination of periods of cells of smooth affine varieties of dimension $\le d$; their Hodge filtration is in $[0, d]$, so their weights are in $[0, 2d]$. Hence $L_n$ lies in the field `boundedWeightField (2 * n)` of periods of geometric systems of weight span $\le 2n$. This replaces Theorem 2.1 of `PROOF.md`.
+4. **Weight-gap separation** ([`WeightGap`](lean/Boyd/WeightGap.lean), adapted from `openai/math`). OpenAI's derivations for Dirichlet values of weight $k$ kill the periods of every geometric system of weight span $< 2k$ (`RSys.VelocityPart.zero_low`). For $k = n + 1$ such a derivation kills $\pi$ and $L_n$ but not $m(P_n)$ ([`StageTwo`](lean/Boyd/StageTwo.lean)).
 
-1. **Exact Witness Evaluation ([PROOF.md, §1](PROOF.md#1-exact-closed-form-evaluation-of-mp_n)).** Jensen's formula in $y$, the hyperbolic-secant density $1/(\pi \cosh x)$, Tonelli's theorem, and contour residue calculus express $T^n m(P_n)$ explicitly as a rational linear combination of $\zeta(n+1)$ (for even $n$) or $i L(\chi_{-4}, n+1)$ (for odd $n$) plus lower-weight terms weighted by even powers of $T$. Because $P_k \in \mathbb{Z}[x_1, \dots, x_n]$ for $1 \le k < n$, all lower special values automatically lie in $F_n$.
-2. **Dimension-to-Weight-Span Theorem ([PROOF.md, §2](PROOF.md#2-the-dimension-to-weight-span-theorem-for-l_n)).** Base case $n = 1$ realizes $2m(Q) = \log \beta$ over $\mathbb{Q}$ via $H^1(\mathbb{G}_{m,\mathbb{Q}}, D_\beta)$ with weights in $\lbrace0, 2\rbrace$. For $n \ge 2$, induction combines Jensen's formula, a real Cayley-transformed doubled variety $V_Q \subset \mathbb{A}^{n+1}_\mathbb{Q}$ of pure dimension $n-1$, Hironaka SNC resolution over $\mathbb{Q}$, real-orthant pole elimination, sum-of-squares affine excision plus finite étale $2^b$-cover, Kaliman–Zaidenberg affine suspension, and Deligne's Weil I weight bounds to keep all geometric Frobenius weights of $M_Q$ in $\lbrace0, 1, \dots, 2n\rbrace$.
-3. **Target Extension $E_m$ ([PROOF.md, §3](PROOF.md#3-the-target-extension-e_m-and-its-2-adic-monodromy)).** For $m = n + 1 \ge 2$, Dupont–Fresán's smooth affine polylogarithm pair at $z = -1$ ($m$ odd) or $z = i$ ($m$ even) over $K = \mathbb{Q}(i)$, together with the rational Kummer splitting $\frac{1}{d}[d]^*$ ($d = \mathrm{ord}(z) \in \lbrace2, 4\rbrace$), produces a 2-dimensional compatibly presented extension $0 \to \mathbb{Q}(0) \to E_m \to \mathbb{Q}(-m) \to 0$ with off-diagonal period $\Lambda_m = \mathrm{Li}_m(z)$. Non-vanishing of $\mathrm{Im}(\Lambda_m / T^m)$ and the full-field 2-adic injectivity argument over $\mathbb{Q}(i)$ show $G_2(E_m)^\circ = \mathbb{G}_a \rtimes \mathbb{G}_m$.
-4. **Frobenius Weight-Gap Separation ([PROOF.md, §4](PROOF.md#4-frobenius-weight-gap-separation-proof-of-theorem-1)).** On $U = E_m \oplus M_{\mathrm{rest}}$ with $M_{\mathrm{rest}} = \mathbb{Q}(-1) \oplus \bigoplus_\ell M_{Q_\ell}(-1)$, every eigenvalue of $\mathrm{Ad}(\gamma^{\mathrm{ss}})$ on $\mathrm{End}(M_{\mathrm{rest},\text{ét}})$ has modulus $\ge q^{-n} > q^{-m}$ (by Deligne's Weil I, without assuming Tate semisimplicity), while the unipotent generator $X_0 \in \mathrm{Lie}(G_2(E_m)^\circ)$ has eigenvalue $q^{-m}$. OpenAI's Period Orbit Bound (*Monodromy and algebraic relations among periods*, Theorem 7.3) descends this unipotent direction to a 1-parameter subgroup shifting $\Lambda_m \mapsto \Lambda_m + t T^m$ while fixing every period of $M_{\mathrm{rest}}$, ruling out any nontrivial algebraic relation over $F_n$.
+The results of `openai/math` used (all as proved theorems `….assembled`): `DirichletOverOne`, `OneKummerTheory`, `GeometricGeneric`, `HComparisonTheorem`, `ShortF1`, `PathConjugates`, `FreeLine`, `FrameMixed`, `Geo.LogComparison`, `KZ.CellCapture`, `Geo.SA.QE`, and the theorems they depend on. Only the modules these need are vendored and built (2,941 of the 3,666 modules imported by `Proofs.CommonPeriodFields`); the `assembled` theorems are copied verbatim into [`lean/Boyd/OAIInputs.lean`](lean/Boyd/OAIInputs.lean) and [`lean/Boyd/OAIInputsKZ.lean`](lean/Boyd/OAIInputsKZ.lean).
 
-## Numerical & Symbolic Checks
+## Verification
 
-Section 5 of [PROOF.md](PROOF.md#5-reproducible-numerical-and-symbolic-self-checks) contains a self-contained Python script (`mpmath` at 85-digit working precision + `sympy`) verifying:
-- Agreement of Theorem 1.1 with numerical quadrature of $m(P_n)$ for $n = 1, \dots, 7$ (errors $\le 2.1 \times 10^{-60}$) and exact table identities for $n = 1, \dots, 6$.
-- Polylogarithm identities for $\mathrm{Li}_m(i)$ ($m = 2, 4, 6, 8$; errors $\le 2.0 \times 10^{-87}$) and $\mathrm{Li}_m(-1)$ ($m = 3, 5, 7$; errors $< 10^{-70}$).
-- Exact symbolic Kummer-splitting conjugations for $m = 2, \dots, 8$.
+Checked on 27–28 December 2026 with Lean `v4.34.1` on Linux (Ubuntu 24.04, x86_64), from a clean build (Mathlib from its cache, all of `openai/math` and `Boyd` compiled):
 
-## Dependencies & Attribution
+| Check | Result |
+| :--- | :--- |
+| `lake build Boyd` | `Build completed successfully (8243 jobs)` — 2,941 `openai/math` modules and 29 `Boyd` modules |
+| `#print axioms` ([`verif/Axioms.lean`](verif/Axioms.lean)) | `[propext, Classical.choice, Quot.sound]` for `boyd_mahler_measure_strict_hierarchy_conjecture`, `transcendence_witness`, `boyd_strict_hierarchy_one`, `transcendence_P1_over_F1` |
+| `leanchecker` ([`verif/run_leanchecker.sh`](verif/run_leanchecker.sh)) | all 29 `Boyd` modules: ok |
+| Source scan | no `sorry`, `admit`, `native_decide` or `axiom` in `lean/Boyd` (29 files) or `lean/OAI` (3,693 files) |
 
-- **External ATG preprints:** OpenAI's December 2026 release [`openai/math`](https://github.com/openai/math) (Apache 2.0), specifically *Monodromy and algebraic relations among periods* (Dec. 9/11, 2026, Theorem 7.3 and §8.1) and *Algebraic independence of odd zeta values* (Dec. 11, 2026, Lemmas 3.1, 3.3 and Appendix A); and D. Goel, `hexagon:2612.01575v1` (Lemma 4.3) for full-field 2-adic injectivity on $H^1_{\mathrm{mot}}(\mathbb{Q}(i), \mathbb{Z}(m))$.
-- **Classical literature:** D. W. Boyd (*Canad. Math. Bull.* 24, 1981, 453–469), M. N. Lalín (*J. Number Theory* 116, 2006, 102–139), C. Dupont & J. Fresán (*A construction of the polylogarithm motive*), P. Deligne (Weil I, Hodge III), H. Hironaka (1964).
-- **AI assistance:** Discovered and independently audited with AI assistance (Gemini 4 Neon, GPT-6.3 Astra).
+Details: [verif/RESULTS.md](verif/RESULTS.md).
+
+## Building
+
+```
+cd lean
+lake build Boyd
+```
+
+Lean `v4.34.1`, Mathlib `d13f23b723b8a846827a245b89c10fc7d3f11612`, `openai/math` at `25d68c071b4859f800ddbe07a3d51f37830104d2` (vendored under `lean/OAI/`, byte-identical to that commit). **Memory.** A few `openai/math` modules need far more memory than a desktop has. Peak resident memory of single `lean` processes: `Deep.Absolute.PPOmegaAction` about 174 GB (3 h 13 min on one core of a Xeon Platinum 8273CL), `Deep.Absolute.PPProjective` about 120 GB (67 min), `Geo.Katz.Fiber` about 56 GB; most other modules need 1–3 GB. The reference build ran on a rented 28-core machine with 762 GB of RAM (about 4.5 hours in total); it cannot finish on a 16 GB machine.
+
+## Relation to `PROOF.md`
+
+- Section 1 (closed forms of $m(P_n)$): the Lean proof uses the structural decomposition above, not the explicit coefficients $\alpha_{n,j}$; the table of small cases and the numerical checks of Section 5 are not formalized.
+- Section 2 (a cohomology system $M_Q$ of Frobenius weights in $[0, 2n]$, via Hironaka resolution, pole elimination, an étale cover and affine suspension): replaced by steps 2–3 above.
+- Sections 3–4 (2-adic monodromy of the polylogarithm extension, Frobenius weight gap, Period Orbit Bound): replaced by OpenAI's archimedean derivations (step 4).
+
+## Dependencies & attribution
+
+- **Arithmetic tensor geometry:** OpenAI, [`openai/math`](https://github.com/openai/math) (Apache 2.0), December 2026; the vendored files keep their license ([`lean/OAI_LICENSE`](lean/OAI_LICENSE)).
+- **Statement:** Google DeepMind, [*Formal Conjectures*](https://github.com/google-deepmind/formal-conjectures) (Apache 2.0).
+- **Classical literature:** D. W. Boyd (*Canad. Math. Bull.* 24, 1981, 453–469), M. N. Lalín (*J. Number Theory* 116, 2006, 102–139), C. J. Smyth (1981), W. M. Lawton (1983), M. Kontsevich & D. Zagier (*Periods*, 2001).
+- **AI assistance:** Discovered and independently audited with AI assistance (Gemini 4 Neon, GPT-6.3 Astra). Lean 4 formalization and paper with Claude Opus 5.6 and Claude Opus 5.5 (Anthropic).
 
 ## License
 

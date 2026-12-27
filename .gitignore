@@ -6,8 +6,6 @@ lean/.lake/
 logs/
 verif/*.export
 verif/*.err
-verif/nanoda*
-verif/statement_nanoda.txt
 HANDOFF_OPUS.md
 post_x.txt
 paper/build/
