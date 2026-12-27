@@ -63,14 +63,22 @@ Since $`\frac{x}{\sin x} = 1 + \sum_{k=1}^\infty \frac{2(2^{2k-1}-1)|B_{2k}|}{(2
 > **Theorem 1.1 (Exact Evaluation of $`m(P_n)`$; cf. Lalín 2006).**
 > For every integer <i>n</i> ≥ 1, the polynomial $`P_n(x_1, \dots, x_n, y) = y \prod_{j=1}^n (1 + x_j) + \prod_{j=1}^n (1 - x_j) \in \mathbb{Z}[x_1, \dots, x_n, y] \setminus \lbrace0\rbrace`$ has logarithmic Mahler measure:
 > - **If <i>n</i> is even:**
+>
 >   $`\displaystyle m(P_n) = \sum_{j=0}^{\frac{n}{2}-1} \frac{\alpha_{n, j}(n - 2j)(2^{n+1-2j} - 1)}{2} \cdot \frac{\zeta(n + 1 - 2j)}{\pi^{n - 2j}}, \qquad (1.2)`$
+>
 >   and therefore
+>
 >   $`\displaystyle T^n m(P_n) = \sum_{j=0}^{\frac{n}{2}-1} \tilde{c}_{n, j} \, T^{2j} \, \zeta(n + 1 - 2j), \qquad \tilde{c}_{n, j} := (-1)^{\frac{n}{2}+j} 2^{n-2j-1} \alpha_{n, j} (n - 2j) (2^{n+1-2j} - 1) \in \mathbb{Q}^\times, \qquad (1.3)`$
+>
 >   with leading ($`j = 0`$) coefficient $`\tilde{c}_{n, 0} = (-1)^{n/2} 2^{n-1} n (2^{n+1} - 1) \ne 0`$.
 > - **If <i>n</i> is odd:**
+>
 >   $`\displaystyle m(P_n) = \sum_{j=0}^{\frac{n-1}{2}} \alpha_{n, j}(n - 2j) 2^{n - 2j} \cdot \frac{L(\chi_{-4}, n + 1 - 2j)}{\pi^{n - 2j}}, \qquad (1.4)`$
+>
 >   and therefore
+>
 >   $`\displaystyle T^n m(P_n) = \sum_{j=0}^{\frac{n-1}{2}} \tilde{d}_{n, j} \, T^{2j} \, \big(i L(\chi_{-4}, n + 1 - 2j)\big), \qquad \tilde{d}_{n, j} := (-1)^{\frac{n-1}{2}+j} 4^{n-2j} \alpha_{n, j} (n - 2j) \in \mathbb{Q}^\times, \qquad (1.5)`$
+>
 >   with leading ($`j = 0`$) coefficient $`\tilde{d}_{n, 0} = (-1)^{(n-1)/2} n \cdot 4^n \ne 0`$.
 
 *Proof.*
@@ -181,7 +189,9 @@ Since $`|Q(x', e^{2\pi i \phi})| \le \|Q\|_{\ell^1}`$ on $`\mathbb{T}^n`$, Jense
 for a real algebraic number $`\beta \in \overline{\mathbb{Q}}^\times \cap \mathbb{R}_{>0}`$. If $`\beta = 1`$, then $`m(Q) = 0`$ and we take $`M_Q = \mathbb{Q}(0)`$ (weight 0). If $`\beta \ne 1`$, let $`D_\beta \subset \mathbb{G}_{m,\mathbb{Q}}`$ be the reduced union of {1} and the closed point of $`\mathbb{G}_{m,\mathbb{Q}}`$ cut out by the minimal polynomial of $`\beta`$ over ℚ. Because $`\beta \in \overline{\mathbb{Q}}^\times \setminus \lbrace1\rbrace`$ is separable over ℚ, $`D_\beta`$ is a **smooth 0-dimensional divisor defined over ℚ** on the smooth affine curve $`\mathbb{G}_{m,\mathbb{Q}}`$. Set $`M_Q := H^1(\mathbb{G}_{m,\mathbb{Q}}, D_\beta)`$. Then:
 1. The real interval $`[1, \beta] \subset \mathbb{G}_m(\mathbb{C})`$ defines a rational relative Betti 1-chain in $`H_1(\mathbb{G}_m(\mathbb{C}), D_\beta(\mathbb{C}); \mathbb{Q})`$ and $`dt/t`$ defines a ℚ-rational algebraic de Rham class in $`H^1_{\mathrm{dR}}(\mathbb{G}_{m,\mathbb{Q}}, D_\beta)`$, whose period pairing is $`\int_1^\beta \frac{dt}{t} = \log \beta = 2m(Q)`$; hence $`m(Q)`$ is a ℚ-multiple of an entry of $`c_{M_Q}^{-1}`$.
 2. The Galois-equivariant long exact sequence of the pair $`(\mathbb{G}_{m,\mathbb{Q}}, D_\beta)`$ reads
+
    $`\displaystyle 0 \longrightarrow \widetilde{H}^0_{\text{ét}}(D_{\beta,\overline{\mathbb{Q}}}, \mathbb{Q}_2) \longrightarrow H^1_{\text{ét}}(\mathbb{G}_{m,\overline{\mathbb{Q}}}, D_{\beta,\overline{\mathbb{Q}}}; \mathbb{Q}_2) \longrightarrow H^1_{\text{ét}}(\mathbb{G}_{m,\overline{\mathbb{Q}}}, \mathbb{Q}_2) \longrightarrow 0.`$
+
    Since $`H^0_{\text{ét}}(D_{\beta,\overline{\mathbb{Q}}}, \mathbb{Q}_2)`$ is a finite permutation representation of $`G_\mathbb{Q}`$ (all Frobenius eigenvalues are roots of unity, hence pure of weight 0) and $`H^1_{\text{ét}}(\mathbb{G}_{m,\overline{\mathbb{Q}}}, \mathbb{Q}_2) = \mathbb{Q}_2(-1)`$ is pure of weight 2, all geometric Frobenius weights of <i>M</i><sub><i>Q</i></sub> lie in $`\lbrace0, 2\rbrace \subset [0, 2]`$.
 
 This proves Theorem 2.1 for <i>n</i> = 1 with <i>M</i><sub><i>Q</i></sub> defined over ℚ.
@@ -274,7 +284,9 @@ Let $`U := \widetilde{X} \setminus D`$ (smooth quasi-projective of dimension <i>
 > *There exist a smooth affine variety $`\widehat{U}`$ of pure dimension <i>n</i> over ℚ, a finite étale morphism $`\rho: \widehat{U} \to U'' \subset U`$ of degree 2<sup><i>b</i></sup> onto an affine open $`U'' \subset U`$ containing $`\overline{\widetilde{\Gamma}}`$, globally principal smooth divisors $`\widehat{Y}_i = \lbrace w_i = 0\rbrace \subset \widehat{U}`$ ($`w_i \in \mathcal{O}(\widehat{U})`$, $`i = 1, \dots, b`$) whose union $`\widehat{Y} = \bigcup_{i=1}^b \widehat{Y}_i`$ is SNC over ℚ, and a smooth affine variety $`Z_{\mathrm{susp}}`$ of dimension $`n + b`$ over ℚ with an algebraic idempotent $`\varepsilon`$ on $`H^*(Z_{\mathrm{susp}})`$ such that:*
 > 1. *$`\int_{\Gamma^\circ} \omega_0 = 2^{-b} \int_{\widehat{\Gamma}} \rho^*(\pi^*\omega_0)`$ is a ℚ-multiple of a period of $`H^n(\widehat{U}, \widehat{Y})`$;*
 > 2. *there is a compatible isomorphism (respecting saturated integral Betti lattices, mixed Hodge structures, de Rham comparison, and 2-adic étale Galois actions)*
+>
 >    $`\displaystyle H^n(\widehat{U}, \widehat{Y}) \xrightarrow{\ \sim\ } \varepsilon\, H^{n+b}(Z_{\mathrm{susp}})(b); \qquad (2.6)`$
+>
 > 3. *all geometric Frobenius weights of $`H^n_{\text{ét}}(\widehat{U}_{\overline{\mathbb{Q}}}, \widehat{Y}_{\overline{\mathbb{Q}}}; \mathbb{Q}_2)`$ lie in {0, 1, …, 2<i>n</i>}.*
 
 *Proof.* Embed $`\widetilde{X} \hookrightarrow \mathbb{P}^N_\mathbb{Q}`$ with homogeneous coordinates $`[Z_0 : \dots : Z_N]`$ and very ample line bundle $`\mathcal{O}_{\widetilde{X}}(1)`$.
@@ -327,20 +339,28 @@ z_m := \begin{cases} -1 & \text{if } m \ge 3 \text{ is odd}, \cr i & \text{if } 
 **Lemma 3.1 (Relation between Λ<sub><i>m</i></sub> and $`\zeta(m)`$ / $`L(\chi_{-4}, m)`$).**
 1. *For every odd <i>m</i> ≥ 3, $`\mathrm{Li}_m(-1) = -(1 - 2^{1-m})\zeta(m)`$, a nonzero rational multiple of $`\zeta(m)`$.*
 2. *For every even $`m = 2k \ge 2`$,*
+
    $`\displaystyle \mathrm{Li}_m(i) = q_m T^m + i \, L(\chi_{-4}, m), \qquad q_m := \frac{2^{-m}(1 - 2^{1-m}) B_m}{2 \cdot m!} \in \mathbb{Q}^\times, \qquad (3.2)`$
+
    *where <i>B</i><sub><i>m</i></sub> is the <i>m</i>-th Bernoulli number.*
 
 *Proof.* (1) $`\mathrm{Li}_m(-1) = \sum_{r=1}^\infty \frac{(-1)^r}{r^m} = 2\sum_{s=1}^\infty \frac{1}{(2s)^m} - \zeta(m) = -(1 - 2^{1-m})\zeta(m)`$. (2) Splitting $`\mathrm{Li}_m(i) = \sum_{r=1}^\infty \frac{i^r}{r^m}`$ into even and odd indices gives $`\mathrm{Li}_m(i) = -2^{-m}(1 - 2^{1-m})\zeta(m) + i L(\chi_{-4}, m)`$. Substituting $`\zeta(2k) = \frac{(-1)^{k+1} B_{2k}(2\pi)^{2k}}{2(2k)!} = -\frac{B_{2k}}{2(2k)!} T^{2k}`$ yields (3.2). ∎
 
 > **Proposition 3.2 (Compatibly Presented Non-Split Extension <i>E</i><sub><i>m</i></sub> over <i>K</i> = ℚ(<i>i</i>)).**
 > *For every integer <i>m</i> ≥ 2, there exists a 2-dimensional compatibly presented system <i>E</i><sub><i>m</i></sub> over <i>K</i> = ℚ(<i>i</i>) sitting in a compatible short exact sequence*
+>
 > $`\displaystyle 0 \longrightarrow \mathbb{Q}(0) \longrightarrow E_m \longrightarrow \mathbb{Q}(-m) \longrightarrow 0 \qquad (3.3)`$
+>
 > *such that:*
 > 1. *In adapted Betti and de Rham bases $`(e_0^B, e_m^B)`$ and $`(e_0^{\mathrm{dR}}, e_m^{\mathrm{dR}})`$, the comparison matrix $`c_{E_m}^{-1}`$ is*
+>
 >    $`\displaystyle c_{E_m}^{-1} = \begin{pmatrix} 1 & \Lambda_m \cr 0 & T^m \end{pmatrix}; \qquad (3.4)`$
+>
 > 2. *the 2-adic étale realization $`E_{m,\text{ét}}`$ is a **non-split** <i>G</i><sub><i>K</i></sub>-extension of $`\mathbb{Q}_2(-m)`$ by $`\mathbb{Q}_2(0)`$.*
 > 3. *Consequently, the identity component $`G_2(E_m)^\circ \subset \mathrm{GL}_2(\mathbb{Q}_2)`$ of the Zariski closure of the <i>G</i><sub><i>K</i></sub>-image is the 2-dimensional affine group*
+>
 >    $`\displaystyle G_2(E_m)^\circ = \mathbb{G}_a \rtimes \mathbb{G}_m = \left\lbrace\begin{pmatrix} 1 & t \cr 0 & \lambda \end{pmatrix} : \lambda \in \mathbb{G}_m, \ t \in \mathbb{G}_a\right\rbrace, \qquad \text{so } X_0 := \begin{pmatrix} 0 & 1 \cr 0 & 0 \end{pmatrix} \in \mathrm{Lie}\big(G_2(E_m)^\circ\big). \qquad (3.5)`$
+>
 
 *Proof.*
 
@@ -397,7 +417,9 @@ where <i>E</i><sub><i>m</i></sub> is the 2-dimensional extension over <i>K</i> =
 
 - **Weight property of $`M_{\mathrm{rest}}`$:** Every summand of $`M_{\mathrm{rest}}`$ has all geometric Frobenius weights in $`\lbrace2, 3, \dots, 2n + 2\rbrace`$.
 - **Algebraic relation on $`c_U^{-1}`$:** By Theorem 2.1, <i>T</i> and every $`T^n m(Q_\ell)`$ are ℚ(<i>i</i>)-linear combinations of entries of $`c_{M_{\mathrm{rest}}}^{-1}`$. Hence Λ<sub><i>m</i></sub> is algebraic over the field $`L_{\mathrm{rest}} := \overline{\mathbb{Q}}\big(\text{entries of } c_{M_{\mathrm{rest}}}^{-1}\big)`$. Taking the minimal polynomial of Λ<sub><i>m</i></sub> over $`L_{\mathrm{rest}}`$ and clearing denominators by a polynomial in the entries of $`c_{M_{\mathrm{rest}}}^{-1}`$ that is nonzero at $`c_{M_{\mathrm{rest}}}^{-1}`$, we exploit the block-diagonal structure $`c_U^{-1} = \mathrm{diag}(c_{E_m}^{-1}, c_{M_{\mathrm{rest}}}^{-1})`$ (where the (0, 1)-entry <i>Z</i> of $`c_{E_m}^{-1}`$ is a distinct formal coordinate from the entries of $`c_{M_{\mathrm{rest}}}^{-1}`$) to obtain a $`\overline{\mathbb{Q}}`$-polynomial <i>R</i> in the matrix entries of $`c_U^{-1}`$ of the form
+
   $`\displaystyle R\big(Z,\, c_{M_{\mathrm{rest}}}^{-1}\big) = \sum_{k=0}^d A_k\big(c_{M_{\mathrm{rest}}}^{-1}\big)\, Z^k, \qquad d \ge 1, \quad A_d\big(c_{M_{\mathrm{rest}}}^{-1}\big) \ne 0, \quad R\big(c_U^{-1}\big) = 0. \qquad (4.2)`$
+
 
 ### Step 2: Frobenius Weight-Gap Separation via the Period Orbit Bound
 
@@ -412,7 +434,9 @@ Choose a prime $`\mathfrak{p}`$ of <i>K</i> = ℚ(<i>i</i>) of residue character
 By multiplicative Jordan decomposition in the linear algebraic group $`G_2(U)^\circ`$ over ℚ<sub>2</sub> (Borel, *Linear Algebraic Groups*, §4.4), the semisimple part $`\gamma^{\mathrm{ss}}`$ lies in $`G_2(U)^\circ(\mathbb{Q}_2)`$ and has the same eigenvalues as $`F_{\mathfrak{p}}^s`$ on every representation of $`G_2(U)^\circ`$. Let $`T_{\mathrm{ad}} := \mathrm{Ad}(\gamma^{\mathrm{ss}})`$ act on $`\mathrm{Lie}(G_2(U)^\circ)`$; it commutes with $`d\pi_1: \mathrm{Lie}(G_2(U)^\circ) \to \mathrm{Lie}(G_2(E_m)^\circ)`$ and $`d\pi_2: \mathrm{Lie}(G_2(U)^\circ) \to \mathrm{End}(M_{\mathrm{rest}, \text{ét}})`$.
 
 1. **Zero $`q^{-m}`$-eigenspace on $`\mathrm{End}(M_{\mathrm{rest}, \text{ét}})`$:** Fix any embedding $`\iota: \overline{\mathbb{Q}}_2 \hookrightarrow \mathbb{C}`$. Every eigenvalue $`\alpha`$ of $`\gamma^{\mathrm{ss}}`$ on $`M_{\mathrm{rest}, \text{ét}}`$ satisfies $`|\iota(\alpha)| = q^{w/2}`$ for some integer $`w \in \lbrace2, 3, \dots, 2n + 2\rbrace`$. Hence every eigenvalue $`\alpha / \beta`$ of $`\mathrm{Ad}(\gamma^{\mathrm{ss}})`$ on $`\mathrm{End}(M_{\mathrm{rest}, \text{ét}})`$ satisfies
+
    $`\displaystyle \left|\iota\!\left(\frac{\alpha}{\beta}\right)\right| = q^{(w_1 - w_2)/2} \ge q^{\frac{2 - (2n + 2)}{2}} = q^{-n} > q^{-(n+1)} = q^{-m}. \qquad (4.4)`$
+
    Thus the $`q^{-m}`$-eigenspace of $`\mathrm{Ad}(\gamma^{\mathrm{ss}})`$ on $`\mathrm{End}(M_{\mathrm{rest}, \text{ét}})`$ is $`\lbrace0\rbrace`$. (This uses only the eigenvalues of $`\gamma^{\mathrm{ss}}`$, requiring no semisimplicity conjecture on <i>G</i><sub><i>K</i></sub>.)
 2. **Lift of <i>X</i><sub>0</sub> from <i>E</i><sub><i>m</i></sub>:** Since $`\pi_1: G_2(U)^\circ \twoheadrightarrow G_2(E_m)^\circ`$ is surjective in characteristic 0, $`d\pi_1`$ is surjective and $`T_{\mathrm{ad}}`$-equivariant. On $`E_{m,\text{ét}}`$, $`\gamma^{\mathrm{ss}}`$ acts in an adapted basis as $`\mathrm{diag}(1, q^m)`$, so $`X_0 = \begin{pmatrix} 0 & 1 \cr 0 & 0 \end{pmatrix} \in \mathrm{Lie}(G_2(E_m)^\circ)`$ (Proposition 3.2(3)) satisfies $`\mathrm{Ad}(\gamma^{\mathrm{ss}})(X_0) = q^{-m} X_0`$. Because $`T_{\mathrm{ad}}`$ is semisimple, $`d\pi_1`$ surjects the $`q^{-m}`$-eigenspace of $`\mathrm{Lie}(G_2(U)^\circ)`$ onto that of $`\mathrm{Lie}(G_2(E_m)^\circ)`$, yielding $`\widetilde{X} \in \mathrm{Lie}(G_2(U)^\circ)`$ with $`T_{\mathrm{ad}}(\widetilde{X}) = q^{-m}\widetilde{X}`$ and $`d\pi_1(\widetilde{X}) = X_0`$.
 3. **Vanishing on $`M_{\mathrm{rest}}`$:** By $`T_{\mathrm{ad}}`$-equivariance of $`d\pi_2`$ and (4.4), $`d\pi_2(\widetilde{X}) = 0`$.
