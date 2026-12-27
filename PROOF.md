@@ -46,7 +46,7 @@ P_n(x_1, \dots, x_n, y) := y \prod_{j=1}^n (1 + x_j) + \prod_{j=1}^n (1 - x_j) \
    - For <i>n</i> = 1, $`2m(Q) = \log \beta`$ is realized directly over ℚ by $`H^1(\mathbb{G}_{m,\mathbb{Q}}, D_\beta)`$, where $`D_\beta`$ is the reduced union of {1} and the closed point of $`\mathbb{G}_{m,\mathbb{Q}}`$ cut out by the minimal polynomial of $`\beta`$.
    - For <i>n</i> ≥ 2, the proof inducts on <i>n</i> via Jensen's formula in <i>x</i><sub><i>n</i></sub>, a real Cayley-transformed doubled variety $`V_Q \subset \mathbb{A}^{n+1}_\mathbb{Q}`$ of pure dimension $`n-1`$, Hironaka strict normal crossings resolution of the reduced complement of the smooth open $`V_Q^\circ \times \mathbb{G}_m`$ together with the two graph boundaries, real-orthant pole elimination, sum-of-squares affine excision plus finite étale 2<sup><i>b</i></sup>-cover, and Kaliman–Zaidenberg affine suspension.
 
-3. **Uniform Geometric Construction and Non-Splitting of the Target Extension <i>E</i><sub><i>m</i></sub> (Section 3, Proposition 3.2).** Set <i>m</i> := <i>n</i> + 1 ≥ 2, and take the ordinary point <i>z</i> = −1 (if <i>m</i> is odd) or <i>z</i> = <i>i</i> (if <i>m</i> is even) over <i>K</i> := ℚ(<i>i</i>). By Dupont–Fresán's affine polylogarithm pair $`(X_z, B_z)`$ with $`X_z = \mathbb{A}^m \setminus \lbrace1 - z t_1 \cdots t_m = 0\rbrace`$ (whose boundary faces $`\lbracet_j = 0\rbrace, \lbracet_j = 1\rbrace`$ are globally principal and SNC, hence compatibly presented by the exact same suspension as in §2.4) and the rational splitting $`[d]^*/d`$ of the Kummer motive $`\mathcal{K}_z`$ ($`d = \mathrm{ord}(z) \in \lbrace2, 4\rbrace`$), pulling back the top Tate summand yields a 2-dimensional compatibly presented extension $`0 \to \mathbb{Q}(0) \to E_m \to \mathbb{Q}(-m) \to 0`$ over <i>K</i> with period matrix $`\begin{pmatrix} 1 & \mathrm{Li}_m(z) \cr 0 & T^m \end{pmatrix}`$. In both parities $`\mathrm{Im}(\mathrm{Li}_m(z)/T^m) \ne 0`$, so <i>E</i><sub><i>m</i></sub> is non-split in $`\mathrm{MHS}_\mathbb{R}`$, hence defines a nonzero class in $`H^1_{\mathrm{mot}}(K, \mathbb{Z}(m)) \otimes \mathbb{Q}`$, whose 2-adic étale realization is non-split by the Beilinson–Lichtenbaum / finite-generation argument over <i>K</i> = ℚ(<i>i</i>).
+3. **Uniform Geometric Construction and Non-Splitting of the Target Extension <i>E</i><sub><i>m</i></sub> (Section 3, Proposition 3.2).** Set <i>m</i> := <i>n</i> + 1 ≥ 2, and take the ordinary point <i>z</i> = −1 (if <i>m</i> is odd) or <i>z</i> = <i>i</i> (if <i>m</i> is even) over <i>K</i> := ℚ(<i>i</i>). By Dupont–Fresán's affine polylogarithm pair $`(X_z, B_z)`$ with $`X_z = \mathbb{A}^m \setminus \lbrace1 - z t_1 \cdots t_m = 0\rbrace`$ (whose boundary faces $`\lbrace t_j = 0\rbrace, \lbrace t_j = 1\rbrace`$ are globally principal and SNC, hence compatibly presented by the exact same suspension as in §2.4) and the rational splitting $`[d]^*/d`$ of the Kummer motive $`\mathcal{K}_z`$ ($`d = \mathrm{ord}(z) \in \lbrace2, 4\rbrace`$), pulling back the top Tate summand yields a 2-dimensional compatibly presented extension $`0 \to \mathbb{Q}(0) \to E_m \to \mathbb{Q}(-m) \to 0`$ over <i>K</i> with period matrix $`\begin{pmatrix} 1 & \mathrm{Li}_m(z) \cr 0 & T^m \end{pmatrix}`$. In both parities $`\mathrm{Im}(\mathrm{Li}_m(z)/T^m) \ne 0`$, so <i>E</i><sub><i>m</i></sub> is non-split in $`\mathrm{MHS}_\mathbb{R}`$, hence defines a nonzero class in $`H^1_{\mathrm{mot}}(K, \mathbb{Z}(m)) \otimes \mathbb{Q}`$, whose 2-adic étale realization is non-split by the Beilinson–Lichtenbaum / finite-generation argument over <i>K</i> = ℚ(<i>i</i>).
 
 4. **Frobenius Weight-Gap Separation via the Period Orbit Bound (Section 4, Proof of Theorem 1).** Adjoining the finitely many lower witnesses <i>P</i><sub><i>k</i></sub> ($`k < n`$) to any putative algebraic relation over <i>F</i><sub><i>n</i></sub>, we work directly on $`U = E_m \oplus M_{\mathrm{rest}}`$ with $`M_{\mathrm{rest}} = \mathbb{Q}(-1) \oplus \bigoplus_{\ell=1}^r M_{Q_\ell}(-1)`$ (no separate lower-weight target block needed). Using the semisimple part $`\gamma^{\mathrm{ss}}`$ of a power $`\gamma = F_{\mathfrak{p}}^s \in G_2(U)^\circ(\mathbb{Q}_2)`$ of one good geometric Frobenius ($`q = N(\mathfrak{p})^s`$), every eigenvalue of $`\mathrm{Ad}(\gamma^{\mathrm{ss}})`$ on $`\mathrm{End}(M_{\mathrm{rest},\text{ét}})`$ has modulus $`\ge q^{-n} > q^{-m}`$ (by Deligne's Weil I, with **no appeal to Tate's semisimplicity conjecture**), whereas the nilpotent generator $`X_0 \in \mathrm{Lie}(G_2(E_m)^\circ)`$ has eigenvalue $`q^{-m}`$. Descending to $`Y \in \mathrm{Lie}(G)(\mathbb{Q})`$ via Theorem 7.3 produces $`g(t) = I + tY \in G(\mathbb{C})`$ fixing every entry of $`c_{M_{\mathrm{rest}}}^{-1}`$ while shifting $`\mathrm{Li}_m(z) \mapsto \mathrm{Li}_m(z) + t T^m`$, contradicting Theorem 7.3.
 
@@ -56,36 +56,28 @@ P_n(x_1, \dots, x_n, y) := y \prod_{j=1}^n (1 + x_j) + \prod_{j=1}^n (1 - x_j) \
 
 Let $`\chi_{-4}`$ denote the primitive quadratic Dirichlet character modulo 4 ($`\chi_{-4}(2k+1) = (-1)^k`$, $`\chi_{-4}(2k) = 0`$), with $`L(\chi_{-4}, s) = \sum_{k=0}^\infty \frac{(-1)^k}{(2k+1)^s}`$ for $`\mathrm{Re}(s) > 0`$. Define the rational Taylor coefficients $`\alpha_{n, j} \in \mathbb{Q}`$ (<i>n</i> ≥ 1, $`j \ge 0`$) by
 ```math
-\left(\frac{x}{\sin x}\right)^n = \sum_{j=0}^\infty \alpha_{n, j}\, x^{2j} \qquad (|x| < \pi). \tag{1.1}
+\left(\frac{x}{\sin x}\right)^n = \sum_{j=0}^\infty \alpha_{n, j}\, x^{2j} \qquad (|x| < \pi). \qquad (1.1)
 ```
 Since $`\frac{x}{\sin x} = 1 + \sum_{k=1}^\infty \frac{2(2^{2k-1}-1)|B_{2k}|}{(2k)!} x^{2k}`$ has strictly positive rational Taylor coefficients, we have $`\alpha_{n, 0} = 1`$ and $`\alpha_{n, j} \in \mathbb{Q}_{>0}`$ for all <i>n</i> ≥ 1 and $`j \ge 0`$. Recall $`T := 2\pi i`$.
 
 > **Theorem 1.1 (Exact Evaluation of $`m(P_n)`$; cf. Lalín 2006).**
 > For every integer <i>n</i> ≥ 1, the polynomial $`P_n(x_1, \dots, x_n, y) = y \prod_{j=1}^n (1 + x_j) + \prod_{j=1}^n (1 - x_j) \in \mathbb{Z}[x_1, \dots, x_n, y] \setminus \lbrace0\rbrace`$ has logarithmic Mahler measure:
 > - **If <i>n</i> is even:**
->   ```math
->   m(P_n) = \sum_{j=0}^{\frac{n}{2}-1} \frac{\alpha_{n, j}(n - 2j)(2^{n+1-2j} - 1)}{2} \cdot \frac{\zeta(n + 1 - 2j)}{\pi^{n - 2j}}, \tag{1.2}
->   ```
+>   $`\displaystyle m(P_n) = \sum_{j=0}^{\frac{n}{2}-1} \frac{\alpha_{n, j}(n - 2j)(2^{n+1-2j} - 1)}{2} \cdot \frac{\zeta(n + 1 - 2j)}{\pi^{n - 2j}}, \qquad (1.2)`$
 >   and therefore
->   ```math
->   T^n m(P_n) = \sum_{j=0}^{\frac{n}{2}-1} \tilde{c}_{n, j} \, T^{2j} \, \zeta(n + 1 - 2j), \qquad \tilde{c}_{n, j} := (-1)^{\frac{n}{2}+j} 2^{n-2j-1} \alpha_{n, j} (n - 2j) (2^{n+1-2j} - 1) \in \mathbb{Q}^\times, \tag{1.3}
->   ```
+>   $`\displaystyle T^n m(P_n) = \sum_{j=0}^{\frac{n}{2}-1} \tilde{c}_{n, j} \, T^{2j} \, \zeta(n + 1 - 2j), \qquad \tilde{c}_{n, j} := (-1)^{\frac{n}{2}+j} 2^{n-2j-1} \alpha_{n, j} (n - 2j) (2^{n+1-2j} - 1) \in \mathbb{Q}^\times, \qquad (1.3)`$
 >   with leading ($`j = 0`$) coefficient $`\tilde{c}_{n, 0} = (-1)^{n/2} 2^{n-1} n (2^{n+1} - 1) \ne 0`$.
 > - **If <i>n</i> is odd:**
->   ```math
->   m(P_n) = \sum_{j=0}^{\frac{n-1}{2}} \alpha_{n, j}(n - 2j) 2^{n - 2j} \cdot \frac{L(\chi_{-4}, n + 1 - 2j)}{\pi^{n - 2j}}, \tag{1.4}
->   ```
+>   $`\displaystyle m(P_n) = \sum_{j=0}^{\frac{n-1}{2}} \alpha_{n, j}(n - 2j) 2^{n - 2j} \cdot \frac{L(\chi_{-4}, n + 1 - 2j)}{\pi^{n - 2j}}, \qquad (1.4)`$
 >   and therefore
->   ```math
->   T^n m(P_n) = \sum_{j=0}^{\frac{n-1}{2}} \tilde{d}_{n, j} \, T^{2j} \, \big(i L(\chi_{-4}, n + 1 - 2j)\big), \qquad \tilde{d}_{n, j} := (-1)^{\frac{n-1}{2}+j} 4^{n-2j} \alpha_{n, j} (n - 2j) \in \mathbb{Q}^\times, \tag{1.5}
->   ```
+>   $`\displaystyle T^n m(P_n) = \sum_{j=0}^{\frac{n-1}{2}} \tilde{d}_{n, j} \, T^{2j} \, \big(i L(\chi_{-4}, n + 1 - 2j)\big), \qquad \tilde{d}_{n, j} := (-1)^{\frac{n-1}{2}+j} 4^{n-2j} \alpha_{n, j} (n - 2j) \in \mathbb{Q}^\times, \qquad (1.5)`$
 >   with leading ($`j = 0`$) coefficient $`\tilde{d}_{n, 0} = (-1)^{(n-1)/2} n \cdot 4^n \ne 0`$.
 
 *Proof.*
 
 **Step 1 (Integrability and Jensen's formula in <i>y</i>).** Write $`A(x) = \prod_{j=1}^n (1 + x_j)`$ and $`B(x) = \prod_{j=1}^n (1 - x_j)`$ for $`x = (x_1, \dots, x_n) \in \mathbb{T}^n`$. For any $`w \in \mathbb{C}`$, Jensen's formula gives $`\int_0^1 \log|e^{2\pi i \phi} + w|\,d\phi = \log^+|w| \ge 0`$, while $`|e^{2\pi i \phi} + w| \le 1 + |w|`$, so
 ```math
-\int_0^1 \big|\log|e^{2\pi i \phi} + w|\big|\, d\phi = 2\int_0^1 \log^+|e^{2\pi i \phi} + w|\, d\phi - \int_0^1 \log|e^{2\pi i \phi} + w|\, d\phi \le 2\log(1 + |w|). \tag{1.6}
+\int_0^1 \big|\log|e^{2\pi i \phi} + w|\big|\, d\phi = 2\int_0^1 \log^+|e^{2\pi i \phi} + w|\, d\phi - \int_0^1 \log|e^{2\pi i \phi} + w|\, d\phi \le 2\log(1 + |w|). \qquad (1.6)
 ```
 Hence for $`A(x) \ne 0`$ (which holds outside a null set on $`\mathbb{T}^n`$),
 ```math
@@ -111,7 +103,7 @@ Let $`\theta_1, \dots, \theta_n`$ be independent $`\mathrm{Unif}(-\pi, \pi)`$ ra
 
 **Step 3 (Tonelli identity).** For every real number $`s \in \mathbb{R}`$, $`\int_0^\infty \frac{1 - \cos(ts)}{t^2}\,dt = \frac{\pi}{2}|s|`$. Since $`\frac{1 - \cos(t S_n)}{t^2} \ge 0`$, Tonelli's theorem gives
 ```math
-m(P_n) = \frac{1}{2}\mathbb{E}[|S_n|] = \frac{1}{\pi}\int_0^\infty \frac{1 - \mathrm{sech}^n(\pi t / 2)}{t^2}\,dt = \frac{1}{2}\int_0^\infty \frac{1 - \mathrm{sech}^n u}{u^2}\,du = \frac{1}{4}\int_{-\infty}^\infty g_n(u)\,du, \tag{1.7}
+m(P_n) = \frac{1}{2}\mathbb{E}[|S_n|] = \frac{1}{\pi}\int_0^\infty \frac{1 - \mathrm{sech}^n(\pi t / 2)}{t^2}\,dt = \frac{1}{2}\int_0^\infty \frac{1 - \mathrm{sech}^n u}{u^2}\,du = \frac{1}{4}\int_{-\infty}^\infty g_n(u)\,du, \qquad (1.7)
 ```
 where $`u = \pi t / 2`$ and $`g_n(u) := (1 - \mathrm{sech}^n u)/u^2`$.
 
@@ -172,11 +164,11 @@ We prove Theorem 2.1 by induction on <i>n</i> ≥ 1.
 
 **Lemma 2.2 (Integrability and Jensen decomposition).** *For every <i>n</i> ≥ 1 and every nonzero $`Q \in \mathbb{C}[x_1, \dots, x_n]`$, $`\log|Q| \in L^1(\mathbb{T}^n)`$. If <i>n</i> ≥ 2 and $`Q(x', x_n) = a_d(x') x_n^d + \dots + a_0(x')`$ with $`d = \deg_{x_n}(Q) \ge 1`$ and $`a_d \ne 0`$, then*
 ```math
-m(Q) = m(a_d) + \frac{1}{T^{n-1}} \int_{\mathbb{T}^{n-1}} \left(\sum_{j : |u_j(x')| > 1} \log|u_j(x')|\right) \frac{dx_1}{x_1} \wedge \cdots \wedge \frac{dx_{n-1}}{x_{n-1}}, \tag{2.1}
+m(Q) = m(a_d) + \frac{1}{T^{n-1}} \int_{\mathbb{T}^{n-1}} \left(\sum_{j : |u_j(x')| > 1} \log|u_j(x')|\right) \frac{dx_1}{x_1} \wedge \cdots \wedge \frac{dx_{n-1}}{x_{n-1}}, \qquad (2.1)
 ```
-*where $`u_1(x'), \dots, u_d(x')`$ are the roots of $`Q(x', \cdot) = 0`$ (counted with multiplicity) for $`x' \in \mathbb{T}^{n-1}`$ outside $`\lbracea_d(x') = 0\rbrace`$, and both terms on the right-hand side are finite.*
+*where $`u_1(x'), \dots, u_d(x')`$ are the roots of $`Q(x', \cdot) = 0`$ (counted with multiplicity) for $`x' \in \mathbb{T}^{n-1}`$ outside $`\lbrace a_d(x') = 0\rbrace`$, and both terms on the right-hand side are finite.*
 
-*Proof.* We induct on <i>n</i>. For <i>n</i> = 1, factoring $`Q(x_1) = a_d \prod_{j=1}^d (x_1 - \alpha_j)`$ and applying (1.6) to each linear factor gives $`\log|Q| \in L^1(\mathbb{T}^1)`$ and $`m(Q) = \log|a_d| + \sum_{|\alpha_j| > 1} \log|\alpha_j|`$. For <i>n</i> ≥ 2, outside the null set $`\lbracea_d(x') = 0\rbrace \subset \mathbb{T}^{n-1}`$, factoring $`Q(x', x_n) = a_d(x') \prod_{j=1}^d (x_n - u_j(x'))`$ and applying (1.6) gives
+*Proof.* We induct on <i>n</i>. For <i>n</i> = 1, factoring $`Q(x_1) = a_d \prod_{j=1}^d (x_1 - \alpha_j)`$ and applying (1.6) to each linear factor gives $`\log|Q| \in L^1(\mathbb{T}^1)`$ and $`m(Q) = \log|a_d| + \sum_{|\alpha_j| > 1} \log|\alpha_j|`$. For <i>n</i> ≥ 2, outside the null set $`\lbrace a_d(x') = 0\rbrace \subset \mathbb{T}^{n-1}`$, factoring $`Q(x', x_n) = a_d(x') \prod_{j=1}^d (x_n - u_j(x'))`$ and applying (1.6) gives
 ```math
 \int_0^1 \big|\log|Q(x', e^{2\pi i \phi})|\big|\, d\phi \le |\log|a_d(x')|| + 2\sum_{j=1}^d \log(1 + |u_j(x')|).
 ```
@@ -189,9 +181,7 @@ Since $`|Q(x', e^{2\pi i \phi})| \le \|Q\|_{\ell^1}`$ on $`\mathbb{T}^n`$, Jense
 for a real algebraic number $`\beta \in \overline{\mathbb{Q}}^\times \cap \mathbb{R}_{>0}`$. If $`\beta = 1`$, then $`m(Q) = 0`$ and we take $`M_Q = \mathbb{Q}(0)`$ (weight 0). If $`\beta \ne 1`$, let $`D_\beta \subset \mathbb{G}_{m,\mathbb{Q}}`$ be the reduced union of {1} and the closed point of $`\mathbb{G}_{m,\mathbb{Q}}`$ cut out by the minimal polynomial of $`\beta`$ over ℚ. Because $`\beta \in \overline{\mathbb{Q}}^\times \setminus \lbrace1\rbrace`$ is separable over ℚ, $`D_\beta`$ is a **smooth 0-dimensional divisor defined over ℚ** on the smooth affine curve $`\mathbb{G}_{m,\mathbb{Q}}`$. Set $`M_Q := H^1(\mathbb{G}_{m,\mathbb{Q}}, D_\beta)`$. Then:
 1. The real interval $`[1, \beta] \subset \mathbb{G}_m(\mathbb{C})`$ defines a rational relative Betti 1-chain in $`H_1(\mathbb{G}_m(\mathbb{C}), D_\beta(\mathbb{C}); \mathbb{Q})`$ and $`dt/t`$ defines a ℚ-rational algebraic de Rham class in $`H^1_{\mathrm{dR}}(\mathbb{G}_{m,\mathbb{Q}}, D_\beta)`$, whose period pairing is $`\int_1^\beta \frac{dt}{t} = \log \beta = 2m(Q)`$; hence $`m(Q)`$ is a ℚ-multiple of an entry of $`c_{M_Q}^{-1}`$.
 2. The Galois-equivariant long exact sequence of the pair $`(\mathbb{G}_{m,\mathbb{Q}}, D_\beta)`$ reads
-   ```math
-   0 \longrightarrow \widetilde{H}^0_{\text{ét}}(D_{\beta,\overline{\mathbb{Q}}}, \mathbb{Q}_2) \longrightarrow H^1_{\text{ét}}(\mathbb{G}_{m,\overline{\mathbb{Q}}}, D_{\beta,\overline{\mathbb{Q}}}; \mathbb{Q}_2) \longrightarrow H^1_{\text{ét}}(\mathbb{G}_{m,\overline{\mathbb{Q}}}, \mathbb{Q}_2) \longrightarrow 0.
-   ```
+   $`\displaystyle 0 \longrightarrow \widetilde{H}^0_{\text{ét}}(D_{\beta,\overline{\mathbb{Q}}}, \mathbb{Q}_2) \longrightarrow H^1_{\text{ét}}(\mathbb{G}_{m,\overline{\mathbb{Q}}}, D_{\beta,\overline{\mathbb{Q}}}; \mathbb{Q}_2) \longrightarrow H^1_{\text{ét}}(\mathbb{G}_{m,\overline{\mathbb{Q}}}, \mathbb{Q}_2) \longrightarrow 0.`$
    Since $`H^0_{\text{ét}}(D_{\beta,\overline{\mathbb{Q}}}, \mathbb{Q}_2)`$ is a finite permutation representation of $`G_\mathbb{Q}`$ (all Frobenius eigenvalues are roots of unity, hence pure of weight 0) and $`H^1_{\text{ét}}(\mathbb{G}_{m,\overline{\mathbb{Q}}}, \mathbb{Q}_2) = \mathbb{Q}_2(-1)`$ is pure of weight 2, all geometric Frobenius weights of <i>M</i><sub><i>Q</i></sub> lie in $`\lbrace0, 2\rbrace \subset [0, 2]`$.
 
 This proves Theorem 2.1 for <i>n</i> = 1 with <i>M</i><sub><i>Q</i></sub> defined over ℚ.
@@ -205,14 +195,14 @@ Now let <i>n</i> ≥ 2 and assume Theorem 2.1 holds for <i>n</i> − 1. The unit
 
 Assume therefore that <i>Q</i> is irreducible, $`d := \deg_{x_n}(Q) \ge 1`$, and $`Q \ne \pm x_n`$; write $`Q(x', x_n) = \sum_{k=0}^d a_k(x') x_n^k`$ with $`a_d, a_0 \in \mathbb{Z}[x_1, \dots, x_{n-1}] \setminus \lbrace0\rbrace`$. By the induction hypothesis, $`T^{n-1} m(a_d)`$ is realized over ℚ by $`M'_{a_d}(-1)`$ with weights in $`[2, 2n] \subset [0, 2n]`$. By Lemma 2.2, it remains to realize the convergent integral
 ```math
-J(Q) := 2 T^{n-1}\big(m(Q) - m(a_d)\big) = \int_{\mathbb{T}^{n-1}} \left(\sum_{|u_j(x')| > 1} \log\big(u_j(x')\overline{u_j(x')}\big)\right) \frac{dx_1}{x_1}\wedge\cdots\wedge\frac{dx_{n-1}}{x_{n-1}}. \tag{2.2}
+J(Q) := 2 T^{n-1}\big(m(Q) - m(a_d)\big) = \int_{\mathbb{T}^{n-1}} \left(\sum_{|u_j(x')| > 1} \log\big(u_j(x')\overline{u_j(x')}\big)\right) \frac{dx_1}{x_1}\wedge\cdots\wedge\frac{dx_{n-1}}{x_{n-1}}. \qquad (2.2)
 ```
 
 **Cayley realification over ℚ.** Introduce affine coordinates $`s' = (s_1, \dots, s_{n-1}) \in \mathbb{A}^{n-1}_\mathbb{Q}`$ and $`(\alpha, \beta) \in \mathbb{A}^2_\mathbb{Q}`$ via
 ```math
 x_j = \frac{1 + i s_j}{1 - i s_j} \qquad (j = 1, \dots, n-1), \qquad u = \alpha + i\beta, \qquad v = \alpha - i\beta.
 ```
-For real $`s_j \in \mathbb{R}`$, $`x_j = e^{i\theta_j}`$ sweeps $`\mathbb{T}^1 \setminus \lbrace-1\rbrace`$ bijectively with $`s_j = \tan(\theta_j/2)`$ strictly increasing, and $`\frac{dx_j}{x_j} = \frac{2i\,ds_j}{1 + s_j^2}`$, $`uv = \alpha^2 + \beta^2`$. Setting $`d_j := \deg_{x_j}(Q)`$ and clearing denominators in $`\widetilde{Q}(s', \alpha, \beta) := \prod_{j=1}^{n-1}(1 - i s_j)^{d_j} Q\!\left(\frac{1+is'}{1-is'}, \alpha + i\beta\right) = F_1 + i F_2`$ produces $`F_1, F_2 \in \mathbb{Z}[s_1, \dots, s_{n-1}, \alpha, \beta]`$. Over ℚ(<i>i</i>), $`(u, v) = (\alpha + i\beta, \alpha - i\beta)`$ identifies $`\lbraceF_1 = F_2 = 0\rbrace`$ (away from $`\prod(1+s_j^2) = 0`$) with $`\lbraceQ(x', u) = 0,\; Q(x'^{-1}, v) = 0\rbrace`$.
+For real $`s_j \in \mathbb{R}`$, $`x_j = e^{i\theta_j}`$ sweeps $`\mathbb{T}^1 \setminus \lbrace-1\rbrace`$ bijectively with $`s_j = \tan(\theta_j/2)`$ strictly increasing, and $`\frac{dx_j}{x_j} = \frac{2i\,ds_j}{1 + s_j^2}`$, $`uv = \alpha^2 + \beta^2`$. Setting $`d_j := \deg_{x_j}(Q)`$ and clearing denominators in $`\widetilde{Q}(s', \alpha, \beta) := \prod_{j=1}^{n-1}(1 - i s_j)^{d_j} Q\!\left(\frac{1+is'}{1-is'}, \alpha + i\beta\right) = F_1 + i F_2`$ produces $`F_1, F_2 \in \mathbb{Z}[s_1, \dots, s_{n-1}, \alpha, \beta]`$. Over ℚ(<i>i</i>), $`(u, v) = (\alpha + i\beta, \alpha - i\beta)`$ identifies $`\lbrace F_1 = F_2 = 0\rbrace`$ (away from $`\prod(1+s_j^2) = 0`$) with $`\lbrace Q(x', u) = 0,\; Q(x'^{-1}, v) = 0\rbrace`$.
 
 Let $`\Delta_{x_n}(x') \in \mathbb{Z}[x_1, \dots, x_{n-1}] \setminus \lbrace0\rbrace`$ be the discriminant of $`Q(x', x_n)`$ with respect to <i>x</i><sub><i>n</i></sub> (nonzero because <i>Q</i> is irreducible in characteristic 0). Choose $`N_j \ge 1`$ large enough that
 ```math
@@ -231,22 +221,22 @@ U_0 := \mathbb{A}^{n-1}_\mathbb{Q} \setminus \left\lbrace D_Q(s') \prod_{j=1}^{n
 
 Define the <i>n</i>-dimensional ℚ-variety $`X_Q := V_Q \times \mathbb{A}^1_\mathbb{Q}`$ (with coordinate <i>t</i>), its smooth open subvariety $`X_Q^\circ := V_Q^\circ \times \mathbb{G}_{m,\mathbb{Q}} \subset X_Q`$, the nowhere-vanishing regular algebraic <i>n</i>-form on $`X_Q^\circ`$
 ```math
-\omega_0 := \frac{ds_1}{1 + s_1^2} \wedge \cdots \wedge \frac{ds_{n-1}}{1 + s_{n-1}^2} \wedge \frac{dt}{t} \in \Omega^n(X_Q^\circ), \qquad \omega := (2i)^{n-1} \omega_0, \tag{2.3}
+\omega_0 := \frac{ds_1}{1 + s_1^2} \wedge \cdots \wedge \frac{ds_{n-1}}{1 + s_{n-1}^2} \wedge \frac{dt}{t} \in \Omega^n(X_Q^\circ), \qquad \omega := (2i)^{n-1} \omega_0, \qquad (2.3)
 ```
 and the open real semialgebraic domain
 ```math
-\Gamma^\circ := \lbrace(s', \alpha, \beta, t) \in V_Q^\circ(\mathbb{R}) \times \mathbb{R} : 1 < t < \alpha^2 + \beta^2\rbrace \subset X_Q^\circ(\mathbb{R}). \tag{2.4}
+\Gamma^\circ := \lbrace(s', \alpha, \beta, t) \in V_Q^\circ(\mathbb{R}) \times \mathbb{R} : 1 < t < \alpha^2 + \beta^2\rbrace \subset X_Q^\circ(\mathbb{R}). \qquad (2.4)
 ```
 Because $`\pi_0 \times \mathrm{id}: V_Q^\circ(\mathbb{R}) \times \mathbb{R}_{>0} \to U_0(\mathbb{R}) \times \mathbb{R}_{>0}`$ is a real local diffeomorphism, pulling back the standard orientation $`ds_1 \wedge \cdots \wedge ds_{n-1} \wedge dt`$ makes all <i>d</i> real sheet contributions add with sign $`+1`$. By Lemma 2.3(2) and (2.2),
 ```math
-J(Q) = \int_{\Gamma^\circ} \omega = (2i)^{n-1} \int_{\Gamma^\circ} \omega_0, \qquad \text{with } \int_{\Gamma^\circ} |\omega_0| < \infty. \tag{2.5}
+J(Q) = \int_{\Gamma^\circ} \omega = (2i)^{n-1} \int_{\Gamma^\circ} \omega_0, \qquad \text{with } \int_{\Gamma^\circ} |\omega_0| < \infty. \qquad (2.5)
 ```
 
 ### 2.3 Hironaka SNC Resolution and Pole Elimination
 
 Let $`\overline{X}_Q`$ be a projective closure of <i>X</i><sub><i>Q</i></sub> over ℚ (of pure dimension <i>n</i>, not assumed normal), and define the reduced proper closed ℚ-subvariety
 ```math
-Z := \big(\overline{X}_Q \setminus X_Q^\circ\big)_{\mathrm{red}} \;\cup\; \overline{\lbracet = 1\rbrace} \;\cup\; \overline{\lbracet = \alpha^2 + \beta^2\rbrace} \subset \overline{X}_Q,
+Z := \big(\overline{X}_Q \setminus X_Q^\circ\big)_{\mathrm{red}} \;\cup\; \overline{\lbrace t = 1\rbrace} \;\cup\; \overline{\lbrace t = \alpha^2 + \beta^2\rbrace} \subset \overline{X}_Q,
 ```
 where the two closures are taken in $`\overline{X}_Q`$. Note that $`\overline{X}_Q \setminus Z \subset X_Q^\circ`$ is smooth over ℚ and $`\omega_0`$ is regular and **nowhere vanishing** on $`\overline{X}_Q \setminus Z`$.
 
@@ -264,13 +254,13 @@ Let $`\widetilde{\Gamma}^\circ := \pi^{-1}(\Gamma^\circ) \subset (\widetilde{X} 
 
 *Proof.* On $`(\overline{X}_Q \setminus Z)(\mathbb{R}) \subset X_Q^\circ(\mathbb{R})`$, $`t \ne 1`$ and $`t \ne \alpha^2 + \beta^2`$, so $`\Gamma^\circ`$ is open-and-closed in $`(\overline{X}_Q \setminus Z)(\mathbb{R})`$. Since π is an ℝ-isomorphism over $`\overline{X}_Q \setminus Z`$, $`\widetilde{\Gamma}^\circ`$ is a union of connected components of $`(\widetilde{X} \setminus \widetilde{Z})(\mathbb{R})`$.
 
-Suppose for contradiction that there exists $`q \in D(\mathbb{R}) \cap \overline{\widetilde{\Gamma}}`$. Let $`E_{a_1}, \dots, E_{a_r}`$ be the ℚ-irreducible components of $`\widetilde{Z}`$ passing through <i>q</i>, with $`E_{a_1} \subset D`$. Because each $`E_{a_j}`$ is **smooth over ℚ**, its geometric irreducible components over ℂ are pairwise disjoint; thus no non-real complex-conjugate pair of geometric branches of $`E_{a_j}`$ can intersect at the real point <i>q</i>. Hence each $`E_{a_j}`$ is smooth over ℝ at <i>q</i>, and their intersections are transverse over ℝ. Choose local real-analytic coordinates $`(z_1, \dots, z_n)`$ centered at <i>q</i> in an open cube $`B_\varepsilon = (-\varepsilon, \varepsilon)^n \subset \widetilde{X}(\mathbb{R})`$ such that $`\widetilde{Z}(\mathbb{R}) \cap B_\varepsilon = \lbracez_1 \cdots z_r = 0\rbrace`$ with $`E_{a_1} \cap B_\varepsilon = \lbracez_1 = 0\rbrace`$.
+Suppose for contradiction that there exists $`q \in D(\mathbb{R}) \cap \overline{\widetilde{\Gamma}}`$. Let $`E_{a_1}, \dots, E_{a_r}`$ be the ℚ-irreducible components of $`\widetilde{Z}`$ passing through <i>q</i>, with $`E_{a_1} \subset D`$. Because each $`E_{a_j}`$ is **smooth over ℚ**, its geometric irreducible components over ℂ are pairwise disjoint; thus no non-real complex-conjugate pair of geometric branches of $`E_{a_j}`$ can intersect at the real point <i>q</i>. Hence each $`E_{a_j}`$ is smooth over ℝ at <i>q</i>, and their intersections are transverse over ℝ. Choose local real-analytic coordinates $`(z_1, \dots, z_n)`$ centered at <i>q</i> in an open cube $`B_\varepsilon = (-\varepsilon, \varepsilon)^n \subset \widetilde{X}(\mathbb{R})`$ such that $`\widetilde{Z}(\mathbb{R}) \cap B_\varepsilon = \lbrace z_1 \cdots z_r = 0\rbrace`$ with $`E_{a_1} \cap B_\varepsilon = \lbrace z_1 = 0\rbrace`$.
 
 Since $`\mathrm{Supp}(\mathrm{div}_{\widetilde{X}}(\pi^*\omega_0)) \subseteq \widetilde{Z}`$, in these coordinates
 ```math
 \pi^*\omega_0 = z_1^{k_1} \cdots z_r^{k_r} \cdot u(z)\, dz_1 \wedge \cdots \wedge dz_n, \qquad k_1, \dots, k_r \in \mathbb{Z}, \quad u(q) \ne 0,
 ```
-with $`k_1 \le -1`$ because $`E_{a_1} \subset D`$. Shrinking $`\varepsilon > 0`$ so $`|u(z)| \ge c > 0`$ on $`B_\varepsilon`$, $`B_\varepsilon \setminus \widetilde{Z}(\mathbb{R})`$ consists of $`2^r`$ connected open real orthants $`\mathcal{O}_\eta = \lbracez \in B_\varepsilon : \eta_j z_j > 0\text{ for }1 \le j \le r\rbrace`$ ($`\eta \in \lbrace\pm 1\rbrace^r`$). Because $`q \in \overline{\widetilde{\Gamma}}`$ and $`\widetilde{\Gamma}^\circ`$ is open-and-closed in $`(\widetilde{X} \setminus \widetilde{Z})(\mathbb{R})`$, $`\widetilde{\Gamma}^\circ`$ contains an entire orthant $`\mathcal{O}_\eta`$. By Tonelli's theorem,
+with $`k_1 \le -1`$ because $`E_{a_1} \subset D`$. Shrinking $`\varepsilon > 0`$ so $`|u(z)| \ge c > 0`$ on $`B_\varepsilon`$, $`B_\varepsilon \setminus \widetilde{Z}(\mathbb{R})`$ consists of $`2^r`$ connected open real orthants $`\mathcal{O}_\eta = \lbrace z \in B_\varepsilon : \eta_j z_j > 0\text{ for }1 \le j \le r\rbrace`$ ($`\eta \in \lbrace\pm 1\rbrace^r`$). Because $`q \in \overline{\widetilde{\Gamma}}`$ and $`\widetilde{\Gamma}^\circ`$ is open-and-closed in $`(\widetilde{X} \setminus \widetilde{Z})(\mathbb{R})`$, $`\widetilde{\Gamma}^\circ`$ contains an entire orthant $`\mathcal{O}_\eta`$. By Tonelli's theorem,
 ```math
 \int_{\Gamma^\circ} |\omega_0| = \int_{\widetilde{\Gamma}^\circ} |\pi^*\omega_0| \ge c \cdot (2\varepsilon)^{n-r} \prod_{j=1}^r \int_0^\varepsilon t^{k_j}\, dt = +\infty,
 ```
@@ -281,24 +271,22 @@ Let $`U := \widetilde{X} \setminus D`$ (smooth quasi-projective of dimension <i>
 ### 2.4 Sum-of-Squares Affine Excision, Étale 2<sup><i>b</i></sup>-Cover, and Suspension
 
 > **Lemma 2.5 (Affine Principalization, Suspension, and Frobenius Weights).**
-> *There exist a smooth affine variety $`\widehat{U}`$ of pure dimension <i>n</i> over ℚ, a finite étale morphism $`\rho: \widehat{U} \to U'' \subset U`$ of degree 2<sup><i>b</i></sup> onto an affine open $`U'' \subset U`$ containing $`\overline{\widetilde{\Gamma}}`$, globally principal smooth divisors $`\widehat{Y}_i = \lbracew_i = 0\rbrace \subset \widehat{U}`$ ($`w_i \in \mathcal{O}(\widehat{U})`$, $`i = 1, \dots, b`$) whose union $`\widehat{Y} = \bigcup_{i=1}^b \widehat{Y}_i`$ is SNC over ℚ, and a smooth affine variety $`Z_{\mathrm{susp}}`$ of dimension $`n + b`$ over ℚ with an algebraic idempotent $`\varepsilon`$ on $`H^*(Z_{\mathrm{susp}})`$ such that:*
+> *There exist a smooth affine variety $`\widehat{U}`$ of pure dimension <i>n</i> over ℚ, a finite étale morphism $`\rho: \widehat{U} \to U'' \subset U`$ of degree 2<sup><i>b</i></sup> onto an affine open $`U'' \subset U`$ containing $`\overline{\widetilde{\Gamma}}`$, globally principal smooth divisors $`\widehat{Y}_i = \lbrace w_i = 0\rbrace \subset \widehat{U}`$ ($`w_i \in \mathcal{O}(\widehat{U})`$, $`i = 1, \dots, b`$) whose union $`\widehat{Y} = \bigcup_{i=1}^b \widehat{Y}_i`$ is SNC over ℚ, and a smooth affine variety $`Z_{\mathrm{susp}}`$ of dimension $`n + b`$ over ℚ with an algebraic idempotent $`\varepsilon`$ on $`H^*(Z_{\mathrm{susp}})`$ such that:*
 > 1. *$`\int_{\Gamma^\circ} \omega_0 = 2^{-b} \int_{\widehat{\Gamma}} \rho^*(\pi^*\omega_0)`$ is a ℚ-multiple of a period of $`H^n(\widehat{U}, \widehat{Y})`$;*
 > 2. *there is a compatible isomorphism (respecting saturated integral Betti lattices, mixed Hodge structures, de Rham comparison, and 2-adic étale Galois actions)*
->    ```math
->    H^n(\widehat{U}, \widehat{Y}) \xrightarrow{\ \sim\ } \varepsilon\, H^{n+b}(Z_{\mathrm{susp}})(b); \tag{2.6}
->    ```
+>    $`\displaystyle H^n(\widehat{U}, \widehat{Y}) \xrightarrow{\ \sim\ } \varepsilon\, H^{n+b}(Z_{\mathrm{susp}})(b); \qquad (2.6)`$
 > 3. *all geometric Frobenius weights of $`H^n_{\text{ét}}(\widehat{U}_{\overline{\mathbb{Q}}}, \widehat{Y}_{\overline{\mathbb{Q}}}; \mathbb{Q}_2)`$ lie in {0, 1, …, 2<i>n</i>}.*
 
 *Proof.* Embed $`\widetilde{X} \hookrightarrow \mathbb{P}^N_\mathbb{Q}`$ with homogeneous coordinates $`[Z_0 : \dots : Z_N]`$ and very ample line bundle $`\mathcal{O}_{\widetilde{X}}(1)`$.
 
 **Step 1 (Sum-of-squares affine excision away from $`\widetilde{X}(\mathbb{R})`$).**
-- Set $`S_0 := Z_0^2 + \dots + Z_N^2 \in H^0(\widetilde{X}, \mathcal{O}_{\widetilde{X}}(2))`$ and $`H_0 := \lbraceS_0 = 0\rbrace`$; then $`H_0(\mathbb{R}) = \emptyset`$ and $`\widetilde{X} \setminus H_0`$ is affine.
-- Choose $`m_D \ge 1`$ large enough that $`\mathcal{O}_{\widetilde{X}}(m_D)(-D)`$ is globally generated over ℚ (Serre's Theorem A), pick globally generating sections $`h_1, \dots, h_r \in H^0(\widetilde{X}, \mathcal{O}_{\widetilde{X}}(m_D)(-D))`$, and set $`F_D := \sum_{k=1}^r h_k^2 \in H^0(\widetilde{X}, \mathcal{O}_{\widetilde{X}}(2m_D)(-2D))`$, $`H_D := \lbraceF_D = 0\rbrace`$. At every real point $`p \in \widetilde{X}(\mathbb{R})`$, $`F_D(p) > 0`$ in the canonically oriented real line $`\mathcal{O}_{\widetilde{X}}(m_D)(-D)^{\otimes 2}_p`$, so $`H_D(\mathbb{R}) = \emptyset`$. Moreover, $`F_D \cdot s_D^2 \in H^0(\widetilde{X}, \mathcal{O}_{\widetilde{X}}(2m_D))`$ is a section of an ample line bundle with support $`D \cup H_D`$, so $`\widetilde{X} \setminus (D \cup H_D)`$ is affine.
-- For each $`i \in \lbrace1, \dots, b\rbrace`$, choose $`m_i \ge 1`$ large enough that $`\mathcal{O}_{\widetilde{X}}(m_i)(-Y_i)`$ is globally generated **and** $`\mathcal{O}_{\widetilde{X}}(2m_i)(-2Y_i)`$ is ample over ℚ. Pick globally generating sections $`g_{i,1}, \dots, g_{i,r_i} \in H^0(\widetilde{X}, \mathcal{O}_{\widetilde{X}}(m_i)(-Y_i))`$ and put $`F_i := \sum_{k=1}^{r_i} g_{i,k}^2 \in H^0(\widetilde{X}, \mathcal{O}_{\widetilde{X}}(2m_i)(-2Y_i))`$, $`H_i := \lbraceF_i = 0\rbrace`$. Again $`H_i(\mathbb{R}) = \emptyset`$, and since $`\mathcal{O}_{\widetilde{X}}(2m_i)(-2Y_i)`$ is ample, $`\widetilde{X} \setminus H_i`$ is affine.
+- Set $`S_0 := Z_0^2 + \dots + Z_N^2 \in H^0(\widetilde{X}, \mathcal{O}_{\widetilde{X}}(2))`$ and $`H_0 := \lbrace S_0 = 0\rbrace`$; then $`H_0(\mathbb{R}) = \emptyset`$ and $`\widetilde{X} \setminus H_0`$ is affine.
+- Choose $`m_D \ge 1`$ large enough that $`\mathcal{O}_{\widetilde{X}}(m_D)(-D)`$ is globally generated over ℚ (Serre's Theorem A), pick globally generating sections $`h_1, \dots, h_r \in H^0(\widetilde{X}, \mathcal{O}_{\widetilde{X}}(m_D)(-D))`$, and set $`F_D := \sum_{k=1}^r h_k^2 \in H^0(\widetilde{X}, \mathcal{O}_{\widetilde{X}}(2m_D)(-2D))`$, $`H_D := \lbrace F_D = 0\rbrace`$. At every real point $`p \in \widetilde{X}(\mathbb{R})`$, $`F_D(p) > 0`$ in the canonically oriented real line $`\mathcal{O}_{\widetilde{X}}(m_D)(-D)^{\otimes 2}_p`$, so $`H_D(\mathbb{R}) = \emptyset`$. Moreover, $`F_D \cdot s_D^2 \in H^0(\widetilde{X}, \mathcal{O}_{\widetilde{X}}(2m_D))`$ is a section of an ample line bundle with support $`D \cup H_D`$, so $`\widetilde{X} \setminus (D \cup H_D)`$ is affine.
+- For each $`i \in \lbrace1, \dots, b\rbrace`$, choose $`m_i \ge 1`$ large enough that $`\mathcal{O}_{\widetilde{X}}(m_i)(-Y_i)`$ is globally generated **and** $`\mathcal{O}_{\widetilde{X}}(2m_i)(-2Y_i)`$ is ample over ℚ. Pick globally generating sections $`g_{i,1}, \dots, g_{i,r_i} \in H^0(\widetilde{X}, \mathcal{O}_{\widetilde{X}}(m_i)(-Y_i))`$ and put $`F_i := \sum_{k=1}^{r_i} g_{i,k}^2 \in H^0(\widetilde{X}, \mathcal{O}_{\widetilde{X}}(2m_i)(-2Y_i))`$, $`H_i := \lbrace F_i = 0\rbrace`$. Again $`H_i(\mathbb{R}) = \emptyset`$, and since $`\mathcal{O}_{\widetilde{X}}(2m_i)(-2Y_i)`$ is ample, $`\widetilde{X} \setminus H_i`$ is affine.
 
 Define $`U'' := (\widetilde{X} \setminus H_0) \cap (\widetilde{X} \setminus (D \cup H_D)) \cap \bigcap_{i=1}^b (\widetilde{X} \setminus H_i) \subset U`$. Because $`\widetilde{X}`$ is separated, $`U''`$ is a finite intersection of affine opens, hence **smooth and affine** of pure dimension <i>n</i> over ℚ, with $`U''(\mathbb{R}) = U(\mathbb{R}) \supset \overline{\widetilde{\Gamma}}`$. For each $`i = 1, \dots, b`$, the regular function $`f_i := (F_i \cdot s_{Y_i}^2)/S_0^{m_i} \in \mathcal{O}(U'')`$ satisfies $`\mathrm{div}_{U''}(f_i) = 2(Y_i \cap U'')`$, and near any point $`p \in U''(\mathbb{R})`$ with local real equation $`z = 0`$ for <i>Y</i><sub><i>i</i></sub> (or $`z = 1`$ off <i>Y</i><sub><i>i</i></sub>), $`f_i = u \cdot z^2`$ with $`u(p) > 0`$.
 
-**Step 2 (Finite étale 2<sup><i>b</i></sup>-cover).** Cover $`U''`$ by Zariski-open affines $`\lbraceV_\alpha\rbrace`$ on which each $`Y_i \cap V_\alpha = \lbracez_{i,\alpha} = 0\rbrace`$ is principal, so $`f_i = u_{i,\alpha} z_{i,\alpha}^2`$ with $`u_{i,\alpha} \in \mathcal{O}(V_\alpha)^\times`$. Gluing $`\mathrm{Spec}\,\mathcal{O}(V_\alpha)[\tilde{w}_1, \dots, \tilde{w}_b]/(\tilde{w}_i^2 - u_{i,\alpha})`$ along $`\tilde{w}_{i,\beta} = (z_{i,\alpha}/z_{i,\beta})\tilde{w}_{i,\alpha}`$ yields a **finite étale morphism** $`\rho: \widehat{U} \to U''`$ of degree 2<sup><i>b</i></sup> over ℚ. Thus $`\widehat{U}`$ is **smooth affine** of pure dimension <i>n</i> over ℚ, and $`w_i := \tilde{w}_{i,\alpha} z_{i,\alpha}`$ glue to global regular functions $`w_1, \dots, w_b \in \mathcal{O}(\widehat{U})`$ with $`w_i^2 = \rho^*(f_i)`$ and $`\mathrm{div}_{\widehat{U}}(w_i) = \rho^*(Y_i \cap U'') =: \widehat{Y}_i`$. Since $`\rho`$ is finite étale, $`\widehat{Y} := \bigcup_{i=1}^b \widehat{Y}_i`$ is SNC over ℚ with each divisor $`\widehat{Y}_i`$ smooth, reduced, and principal, possibly disconnected.
+**Step 2 (Finite étale 2<sup><i>b</i></sup>-cover).** Cover $`U''`$ by Zariski-open affines $`\lbrace V_\alpha\rbrace`$ on which each $`Y_i \cap V_\alpha = \lbrace z_{i,\alpha} = 0\rbrace`$ is principal, so $`f_i = u_{i,\alpha} z_{i,\alpha}^2`$ with $`u_{i,\alpha} \in \mathcal{O}(V_\alpha)^\times`$. Gluing $`\mathrm{Spec}\,\mathcal{O}(V_\alpha)[\tilde{w}_1, \dots, \tilde{w}_b]/(\tilde{w}_i^2 - u_{i,\alpha})`$ along $`\tilde{w}_{i,\beta} = (z_{i,\alpha}/z_{i,\beta})\tilde{w}_{i,\alpha}`$ yields a **finite étale morphism** $`\rho: \widehat{U} \to U''`$ of degree 2<sup><i>b</i></sup> over ℚ. Thus $`\widehat{U}`$ is **smooth affine** of pure dimension <i>n</i> over ℚ, and $`w_i := \tilde{w}_{i,\alpha} z_{i,\alpha}`$ glue to global regular functions $`w_1, \dots, w_b \in \mathcal{O}(\widehat{U})`$ with $`w_i^2 = \rho^*(f_i)`$ and $`\mathrm{div}_{\widehat{U}}(w_i) = \rho^*(Y_i \cap U'') =: \widehat{Y}_i`$. Since $`\rho`$ is finite étale, $`\widehat{Y} := \bigcup_{i=1}^b \widehat{Y}_i`$ is SNC over ℚ with each divisor $`\widehat{Y}_i`$ smooth, reduced, and principal, possibly disconnected.
 
 Because $`u_{i,\alpha}(p) > 0`$ at every real point $`p \in V_\alpha(\mathbb{R})`$ (including points on $`Y_i(\mathbb{R})`$), $`\rho|_{\widehat{U}(\mathbb{R})} : \widehat{U}(\mathbb{R}) \to U''(\mathbb{R})`$ is an unramified 2<sup><i>b</i></sup>-sheeted real covering space. The same triangulated chain lies in $`U''`$ and defines a class <i>C</i> relative to $`\widetilde{Y} \cap U''`$. Summing all lifts of each simplex gives the transfer for the covering of pairs, with $`\rho_* \mathrm{Tr}_\rho(C) = 2^b C`$. This produces a compact relative <i>n</i>-cycle $`\widehat{\Gamma} := \mathrm{Tr}_\rho(C) \in H_n(\widehat{U}(\mathbb{C}), \widehat{Y}(\mathbb{C}); \mathbb{Q})`$ (requiring no orientability hypothesis on $`\widehat{U}(\mathbb{R}) \to U''(\mathbb{R})`$) such that $`\int_{\widehat{\Gamma}} \rho^*(\pi^*\omega_0) = 2^b \int_{\Gamma^\circ} \omega_0`$, proving (1).
 
@@ -306,19 +294,19 @@ Because $`u_{i,\alpha}(p) > 0`$ at every real point $`p \in V_\alpha(\mathbb{R})
 ```math
 Z_{\mathrm{susp}} := \left\lbrace(p, u_1, v_1, \dots, u_b, v_b) \in \widehat{U} \times \mathbb{A}^{2b}_\mathbb{Q} \;:\; u_i v_i = w_i(p) \text{ for } i = 1, \dots, b\right\rbrace.
 ```
-At any point where $`u_i = v_i = 0`$ for <i>i</i> ∈ <i>I</i>, we have $`w_i = 0`$ (<i>i</i> ∈ <i>I</i>), and the SNC transversality of $`\lbracew_i = 0\rbrace`$ implies linear independence of $`\lbracedw_i\rbrace_{i \in I}`$, so the Jacobian of $`\lbraceu_i v_i - w_i\rbrace`$ has full rank <i>b</i> everywhere; hence $`Z_{\mathrm{susp}}`$ is **smooth affine** of dimension $`n + b`$ over ℚ. Let $`e_i: Z_{\mathrm{susp}} \to Z_{\mathrm{susp}}`$ be the commuting algebraic retractions replacing $`(u_i, v_i)`$ by $`(1, w_i)`$, and set $`\varepsilon := \prod_{i=1}^b (1 - e_i^*)`$. Writing $`Z^\circ := \lbraceu_1 \cdots u_b \ne 0\rbrace \cong \widehat{U} \times \mathbb{G}_m^b`$ and $`Z_{\widehat{Y}} := Z_{\mathrm{susp}} \times_{\widehat{U}} \widehat{Y}`$, we verify the exact argument of *Algebraic independence of odd zeta values*, Lemma 3.3, that both natural arrows
+At any point where $`u_i = v_i = 0`$ for <i>i</i> ∈ <i>I</i>, we have $`w_i = 0`$ (<i>i</i> ∈ <i>I</i>), and the SNC transversality of $`\lbrace w_i = 0\rbrace`$ implies linear independence of $`\lbrace dw_i\rbrace_{i \in I}`$, so the Jacobian of $`\lbrace u_i v_i - w_i\rbrace`$ has full rank <i>b</i> everywhere; hence $`Z_{\mathrm{susp}}`$ is **smooth affine** of dimension $`n + b`$ over ℚ. Let $`e_i: Z_{\mathrm{susp}} \to Z_{\mathrm{susp}}`$ be the commuting algebraic retractions replacing $`(u_i, v_i)`$ by $`(1, w_i)`$, and set $`\varepsilon := \prod_{i=1}^b (1 - e_i^*)`$. Writing $`Z^\circ := \lbrace u_1 \cdots u_b \ne 0\rbrace \cong \widehat{U} \times \mathbb{G}_m^b`$ and $`Z_{\widehat{Y}} := Z_{\mathrm{susp}} \times_{\widehat{U}} \widehat{Y}`$, we verify the exact argument of *Algebraic independence of odd zeta values*, Lemma 3.3, that both natural arrows
 ```math
-\varepsilon H^{n+b}(Z_{\mathrm{susp}}) \xleftarrow{\ \sim\ } \varepsilon H^{n+b}(Z_{\mathrm{susp}}, Z_{\widehat{Y}}) \xrightarrow{\ \sim\ } \varepsilon H^{n+b}(Z^\circ, Z^\circ \cap Z_{\widehat{Y}}) \tag{2.7}
+\varepsilon H^{n+b}(Z_{\mathrm{susp}}) \xleftarrow{\ \sim\ } \varepsilon H^{n+b}(Z_{\mathrm{susp}}, Z_{\widehat{Y}}) \xrightarrow{\ \sim\ } \varepsilon H^{n+b}(Z^\circ, Z^\circ \cap Z_{\widehat{Y}}) \qquad (2.7)
 ```
 are isomorphisms on integral Betti cohomology (and hence compatibly across mixed Hodge structures, de Rham cohomology, and 2-adic étale cohomology):
-- *Left arrow:* Over any nonempty intersection of components of $`\widehat{Y}`$, choose one vanishing equation $`w_i = 0`$. On the fiber $`\lbraceu_i v_i = 0\rbrace`$, contracting $`(u_i, v_i)`$ linearly to $`(0, 0)`$ and then sliding <i>u</i><sub><i>i</i></sub> to 1 shows <i>e</i><sub><i>i</i></sub> is homotopic to the identity over that intersection; thus $`1 - e_i^*`$ vanishes on the corresponding summand (with <i>i</i> possibly depending on the intersection). The product $`\varepsilon`$ therefore vanishes on the entire <i>E</i><sub>1</sub>-page of the closed-cover spectral sequence of $`Z_{\widehat{Y}}`$, whence $`\varepsilon H^*(Z_{\widehat{Y}}) = 0`$.
+- *Left arrow:* Over any nonempty intersection of components of $`\widehat{Y}`$, choose one vanishing equation $`w_i = 0`$. On the fiber $`\lbrace u_i v_i = 0\rbrace`$, contracting $`(u_i, v_i)`$ linearly to $`(0, 0)`$ and then sliding <i>u</i><sub><i>i</i></sub> to 1 shows <i>e</i><sub><i>i</i></sub> is homotopic to the identity over that intersection; thus $`1 - e_i^*`$ vanishes on the corresponding summand (with <i>i</i> possibly depending on the intersection). The product $`\varepsilon`$ therefore vanishes on the entire <i>E</i><sub>1</sub>-page of the closed-cover spectral sequence of $`Z_{\widehat{Y}}`$, whence $`\varepsilon H^*(Z_{\widehat{Y}}) = 0`$.
 - *Right arrow:* Compare derived direct images to $`\widehat{U}`$ of the two relative cochain complexes. Off $`\widehat{Y}`$ they coincide. On a small polydisk centered at a point of $`\widehat{Y}`$, take the vanishing <i>w</i><sub><i>i</i></sub> (<i>i</i> ∈ <i>I</i>) as part of a local coordinate system and trivialize the remaining factors ($`j \notin I`$) by <i>u</i><sub><i>j</i></sub>. Sending $`(u_i, v_i, w_i) \mapsto (a u_i, a v_i, a^2 w_i)`$ for <i>i</i> ∈ <i>I</i> as $`a \in [0, 1]`$ decreases to 0 (keeping <i>u</i><sub><i>j</i></sub> fixed and setting $`v_j = w_j / u_j`$ for $`j \notin I`$) contracts $`(Z_{\mathrm{susp}}, Z_{\widehat{Y}})`$ into $`Z_{\widehat{Y}}`$; on $`(Z^\circ, Z^\circ \cap Z_{\widehat{Y}})`$, contracting the base coordinates $`w_i \mapsto a^2 w_i`$ (<i>i</i> ∈ <i>I</i>) while keeping all <i>u</i><sub><i>k</i></sub> fixed ($`v_k = w_k/u_k`$) contracts the pair into $`Z^\circ \cap Z_{\widehat{Y}}`$. Hence both relative direct images have zero stalks along $`\widehat{Y}`$, giving the right isomorphism.
 
 Finally, on $`(Z^\circ, Z^\circ \cap Z_{\widehat{Y}}) \cong (\widehat{U}, \widehat{Y}) \times \mathbb{G}_m^b`$, each $`1 - e_i^*`$ kills $`H^0(\mathbb{G}_m)`$ and is the identity on $`H^1(\mathbb{G}_m) = \mathbb{Z}(-1)`$, so Künneth gives $`\varepsilon H^{n+b}(Z^\circ, Z^\circ \cap Z_{\widehat{Y}}) \cong H^n(\widehat{U}, \widehat{Y})(-b)`$. Twisting by $`\mathbb{Q}(b)`$ yields (2.6).
 
 **Step 4 (Frobenius weight bound via Deligne's Weil I).** By Nagata compactification and Hironaka's embedded resolution over ℚ (with centers supported strictly outside the smooth SNC locus $`\widehat{U}`$), choose a smooth projective compactification $`\overline{\widehat{U}}`$ of $`\widehat{U}`$ of dimension <i>n</i> over ℚ such that $`D_{\mathrm{bdy}} \cup \overline{\widehat{Y}}`$ is SNC over ℚ ($`D_{\mathrm{bdy}} := \overline{\widehat{U}} \setminus \widehat{U}`$). Spread $`(\overline{\widehat{U}}, D_{\mathrm{bdy}}, \overline{\widehat{Y}})`$ to a smooth proper model with relative SNC divisor over $`\mathbb{Z}[1/N]`$ ($`N \ge 1`$), and let $`p \nmid 2N`$ be an odd prime of good reduction. In the Galois-equivariant exact sequence
 ```math
-H^{n-1}_{\text{ét}}(\widehat{Y}_{\overline{\mathbb{Q}}}, \mathbb{Q}_2) \longrightarrow H^n_{\text{ét}}(\widehat{U}_{\overline{\mathbb{Q}}}, \widehat{Y}_{\overline{\mathbb{Q}}}; \mathbb{Q}_2) \longrightarrow H^n_{\text{ét}}(\widehat{U}_{\overline{\mathbb{Q}}}, \mathbb{Q}_2): \tag{2.8}
+H^{n-1}_{\text{ét}}(\widehat{Y}_{\overline{\mathbb{Q}}}, \mathbb{Q}_2) \longrightarrow H^n_{\text{ét}}(\widehat{U}_{\overline{\mathbb{Q}}}, \widehat{Y}_{\overline{\mathbb{Q}}}; \mathbb{Q}_2) \longrightarrow H^n_{\text{ét}}(\widehat{U}_{\overline{\mathbb{Q}}}, \mathbb{Q}_2): \qquad (2.8)
 ```
 - In the Gysin spectral sequence for $`\widehat{U} = \overline{\widehat{U}} \setminus D_{\mathrm{bdy}}`$, the <i>E</i><sub>1</sub>-terms contributing to $`H^n_{\text{ét}}(\widehat{U}_{\overline{\mathbb{Q}}}, \mathbb{Q}_2)`$ are $`\bigoplus_{|I|=r} H^{n-r}_{\text{ét}}(D_I, \mathbb{Q}_2)(-r)`$ ($`0 \le r \le n`$). By Deligne's Weil I (1974), $`H^{n-r}_{\text{ét}}(D_I, \mathbb{Q}_2)`$ is pure of weight $`n - r`$, so twisting by $`(-r)`$ gives weight $`n + r \in [n, 2n]`$.
 - In the Mayer–Vietoris spectral sequence for $`\widehat{Y} = \bigcup_{i=1}^b \widehat{Y}_i`$, the <i>E</i><sub>1</sub>-terms contributing to $`H^{n-1}_{\text{ét}}(\widehat{Y}_{\overline{\mathbb{Q}}}, \mathbb{Q}_2)`$ are $`\bigoplus_{|J|=s} H^{n-s}_{\text{ét}}(\widehat{Y}_J, \mathbb{Q}_2)`$ ($`1 \le s \le n`$). By the same Gysin spectral sequence on each stratum $`\widehat{Y}_J = \overline{\widehat{Y}}_J \setminus D_{\mathrm{bdy}, J}`$, every Frobenius eigenvalue has weight in $`[n - s, 2(n - s)] \subseteq [0, 2n - 2]`$.
@@ -333,34 +321,26 @@ By exactness of (2.8), all geometric Frobenius weights of $`H^n_{\text{ét}}(\wi
 
 Fix <i>m</i> := <i>n</i> + 1 ≥ 2 and set <i>K</i> := ℚ(<i>i</i>). Define the ordinary point $`z_m \in K \setminus \lbrace0, 1\rbrace`$ and target polylogarithm value Λ<sub><i>m</i></sub> by
 ```math
-z_m := \begin{cases} -1 & \text{if } m \ge 3 \text{ is odd}, \cr i & \text{if } m \ge 2 \text{ is even}, \end{cases} \qquad \Lambda_m := \mathrm{Li}_m(z_m). \tag{3.1}
+z_m := \begin{cases} -1 & \text{if } m \ge 3 \text{ is odd}, \cr i & \text{if } m \ge 2 \text{ is even}, \end{cases} \qquad \Lambda_m := \mathrm{Li}_m(z_m). \qquad (3.1)
 ```
 
 **Lemma 3.1 (Relation between Λ<sub><i>m</i></sub> and $`\zeta(m)`$ / $`L(\chi_{-4}, m)`$).**
 1. *For every odd <i>m</i> ≥ 3, $`\mathrm{Li}_m(-1) = -(1 - 2^{1-m})\zeta(m)`$, a nonzero rational multiple of $`\zeta(m)`$.*
 2. *For every even $`m = 2k \ge 2`$,*
-   ```math
-   \mathrm{Li}_m(i) = q_m T^m + i \, L(\chi_{-4}, m), \qquad q_m := \frac{2^{-m}(1 - 2^{1-m}) B_m}{2 \cdot m!} \in \mathbb{Q}^\times, \tag{3.2}
-   ```
+   $`\displaystyle \mathrm{Li}_m(i) = q_m T^m + i \, L(\chi_{-4}, m), \qquad q_m := \frac{2^{-m}(1 - 2^{1-m}) B_m}{2 \cdot m!} \in \mathbb{Q}^\times, \qquad (3.2)`$
    *where <i>B</i><sub><i>m</i></sub> is the <i>m</i>-th Bernoulli number.*
 
 *Proof.* (1) $`\mathrm{Li}_m(-1) = \sum_{r=1}^\infty \frac{(-1)^r}{r^m} = 2\sum_{s=1}^\infty \frac{1}{(2s)^m} - \zeta(m) = -(1 - 2^{1-m})\zeta(m)`$. (2) Splitting $`\mathrm{Li}_m(i) = \sum_{r=1}^\infty \frac{i^r}{r^m}`$ into even and odd indices gives $`\mathrm{Li}_m(i) = -2^{-m}(1 - 2^{1-m})\zeta(m) + i L(\chi_{-4}, m)`$. Substituting $`\zeta(2k) = \frac{(-1)^{k+1} B_{2k}(2\pi)^{2k}}{2(2k)!} = -\frac{B_{2k}}{2(2k)!} T^{2k}`$ yields (3.2). ∎
 
 > **Proposition 3.2 (Compatibly Presented Non-Split Extension <i>E</i><sub><i>m</i></sub> over <i>K</i> = ℚ(<i>i</i>)).**
 > *For every integer <i>m</i> ≥ 2, there exists a 2-dimensional compatibly presented system <i>E</i><sub><i>m</i></sub> over <i>K</i> = ℚ(<i>i</i>) sitting in a compatible short exact sequence*
-> ```math
-> 0 \longrightarrow \mathbb{Q}(0) \longrightarrow E_m \longrightarrow \mathbb{Q}(-m) \longrightarrow 0 \tag{3.3}
-> ```
+> $`\displaystyle 0 \longrightarrow \mathbb{Q}(0) \longrightarrow E_m \longrightarrow \mathbb{Q}(-m) \longrightarrow 0 \qquad (3.3)`$
 > *such that:*
 > 1. *In adapted Betti and de Rham bases $`(e_0^B, e_m^B)`$ and $`(e_0^{\mathrm{dR}}, e_m^{\mathrm{dR}})`$, the comparison matrix $`c_{E_m}^{-1}`$ is*
->    ```math
->    c_{E_m}^{-1} = \begin{pmatrix} 1 & \Lambda_m \cr 0 & T^m \end{pmatrix}; \tag{3.4}
->    ```
+>    $`\displaystyle c_{E_m}^{-1} = \begin{pmatrix} 1 & \Lambda_m \cr 0 & T^m \end{pmatrix}; \qquad (3.4)`$
 > 2. *the 2-adic étale realization $`E_{m,\text{ét}}`$ is a **non-split** <i>G</i><sub><i>K</i></sub>-extension of $`\mathbb{Q}_2(-m)`$ by $`\mathbb{Q}_2(0)`$.*
 > 3. *Consequently, the identity component $`G_2(E_m)^\circ \subset \mathrm{GL}_2(\mathbb{Q}_2)`$ of the Zariski closure of the <i>G</i><sub><i>K</i></sub>-image is the 2-dimensional affine group*
->    ```math
->    G_2(E_m)^\circ = \mathbb{G}_a \rtimes \mathbb{G}_m = \left\lbrace\begin{pmatrix} 1 & t \cr 0 & \lambda \end{pmatrix} : \lambda \in \mathbb{G}_m, \ t \in \mathbb{G}_a\right\rbrace, \qquad \text{so } X_0 := \begin{pmatrix} 0 & 1 \cr 0 & 0 \end{pmatrix} \in \mathrm{Lie}\big(G_2(E_m)^\circ\big). \tag{3.5}
->    ```
+>    $`\displaystyle G_2(E_m)^\circ = \mathbb{G}_a \rtimes \mathbb{G}_m = \left\lbrace\begin{pmatrix} 1 & t \cr 0 & \lambda \end{pmatrix} : \lambda \in \mathbb{G}_m, \ t \in \mathbb{G}_a\right\rbrace, \qquad \text{so } X_0 := \begin{pmatrix} 0 & 1 \cr 0 & 0 \end{pmatrix} \in \mathrm{Lie}\big(G_2(E_m)^\circ\big). \qquad (3.5)`$
 
 *Proof.*
 
@@ -368,7 +348,7 @@ z_m := \begin{cases} -1 & \text{if } m \ge 3 \text{ is odd}, \cr i & \text{if } 
 ```math
 X_z := \mathbb{A}^m_K \setminus \lbrace1 - z t_1 \cdots t_m = 0\rbrace
 ```
-relative to the boundary divisor $`B_z \subset X_z`$ cut out by the $`2m`$ coordinate hyperplanes $`\lbracet_j = 0\rbrace`$ and $`\lbracet_j = 1\rbrace`$ ($`1 \le j \le m`$) restricted to <i>X</i><sub><i>z</i></sub>. Because $`z \ne 1`$, the hypersurface $`\lbrace1 - z t_1 \cdots t_m = 0\rbrace`$ avoids $`(1, \dots, 1)`$ and meets all faces transversely; thus the components of <i>B</i><sub><i>z</i></sub> are **globally principal and have strict normal crossings** on <i>X</i><sub><i>z</i></sub>. Applying the exact Kaliman–Zaidenberg affine suspension of Lemma 2.5 (Step 3) directly to $`(X_z, B_z)`$ realizes $`H^m(X_z, B_z)`$ as a compatible direct summand $`\varepsilon H^{3m}(Z_z)(2m)`$ of a smooth affine variety over <i>K</i>.
+relative to the boundary divisor $`B_z \subset X_z`$ cut out by the $`2m`$ coordinate hyperplanes $`\lbrace t_j = 0\rbrace`$ and $`\lbrace t_j = 1\rbrace`$ ($`1 \le j \le m`$) restricted to <i>X</i><sub><i>z</i></sub>. Because $`z \ne 1`$, the hypersurface $`\lbrace1 - z t_1 \cdots t_m = 0\rbrace`$ avoids $`(1, \dots, 1)`$ and meets all faces transversely; thus the components of <i>B</i><sub><i>z</i></sub> are **globally principal and have strict normal crossings** on <i>X</i><sub><i>z</i></sub>. Applying the exact Kaliman–Zaidenberg affine suspension of Lemma 2.5 (Step 3) directly to $`(X_z, B_z)`$ realizes $`H^m(X_z, B_z)`$ as a compatible direct summand $`\varepsilon H^{3m}(Z_z)(2m)`$ of a smooth affine variety over <i>K</i>.
 
 By Dupont–Fresán (Theorems 1.3, 3.3, 3.4, 3.9 and Proposition 3.8), the motivic polylogarithm $`\mathrm{Pol}_m(z)`$ is realized by $`H^m(X_z, B_z)`$ in $`\mathrm{MT}(K)`$ of rank $`m + 1`$ whose period matrix (taking the branch $`\log z = a T`$ with $`a = \frac{1}{2}`$ for <i>z</i> = −1 and $`a = \frac{1}{4}`$ for <i>z</i> = <i>i</i>) has top row $`(1, \mathrm{Li}_1(z), \dots, \mathrm{Li}_m(z))`$ and lower $`m \times m`$ block $`\exp(a N)\,\mathrm{diag}(T, T^2, \dots, T^m)`$ (where $`N(e_{r+1}^B) = e_r^B`$ for $`1 \le r \le m - 1`$), and whose quotient $`\mathrm{Pol}_m(z) / \mathbb{Q}(0)`$ is isomorphic in $`\mathrm{MT}(K)`$ to $`\mathrm{Sym}^{m-1}(\mathcal{K}_z)(-1)`$, where $`\mathcal{K}_z = H^1(\mathbb{G}_{m,K}, \lbrace1, z\rbrace)`$ is the Kummer 1-motive of <i>z</i>.
 
@@ -411,21 +391,19 @@ Therefore Λ<sub><i>m</i></sub> is algebraic over $`F_n = \overline{\mathbb{Q}}(
 
 Form the finite direct sum of compatibly presented systems over <i>K</i> = ℚ(<i>i</i>):
 ```math
-U := E_m \;\oplus\; M_{\mathrm{rest}}, \qquad M_{\mathrm{rest}} := \mathbb{Q}(-1) \;\oplus\; \bigoplus_{\ell=1}^r M_{Q_\ell}(-1), \tag{4.1}
+U := E_m \;\oplus\; M_{\mathrm{rest}}, \qquad M_{\mathrm{rest}} := \mathbb{Q}(-1) \;\oplus\; \bigoplus_{\ell=1}^r M_{Q_\ell}(-1), \qquad (4.1)
 ```
 where <i>E</i><sub><i>m</i></sub> is the 2-dimensional extension over <i>K</i> = ℚ(<i>i</i>) from Proposition 3.2, $`\mathbb{Q}(-1)`$ is the Tate line (weight 2, period $`T = 2\pi i`$), and each $`M_{Q_\ell}(-1)`$ is the base change to <i>K</i> = ℚ(<i>i</i>) of the system over ℚ from Theorem 2.1.
 
 - **Weight property of $`M_{\mathrm{rest}}`$:** Every summand of $`M_{\mathrm{rest}}`$ has all geometric Frobenius weights in $`\lbrace2, 3, \dots, 2n + 2\rbrace`$.
 - **Algebraic relation on $`c_U^{-1}`$:** By Theorem 2.1, <i>T</i> and every $`T^n m(Q_\ell)`$ are ℚ(<i>i</i>)-linear combinations of entries of $`c_{M_{\mathrm{rest}}}^{-1}`$. Hence Λ<sub><i>m</i></sub> is algebraic over the field $`L_{\mathrm{rest}} := \overline{\mathbb{Q}}\big(\text{entries of } c_{M_{\mathrm{rest}}}^{-1}\big)`$. Taking the minimal polynomial of Λ<sub><i>m</i></sub> over $`L_{\mathrm{rest}}`$ and clearing denominators by a polynomial in the entries of $`c_{M_{\mathrm{rest}}}^{-1}`$ that is nonzero at $`c_{M_{\mathrm{rest}}}^{-1}`$, we exploit the block-diagonal structure $`c_U^{-1} = \mathrm{diag}(c_{E_m}^{-1}, c_{M_{\mathrm{rest}}}^{-1})`$ (where the (0, 1)-entry <i>Z</i> of $`c_{E_m}^{-1}`$ is a distinct formal coordinate from the entries of $`c_{M_{\mathrm{rest}}}^{-1}`$) to obtain a $`\overline{\mathbb{Q}}`$-polynomial <i>R</i> in the matrix entries of $`c_U^{-1}`$ of the form
-  ```math
-  R\big(Z,\, c_{M_{\mathrm{rest}}}^{-1}\big) = \sum_{k=0}^d A_k\big(c_{M_{\mathrm{rest}}}^{-1}\big)\, Z^k, \qquad d \ge 1, \quad A_d\big(c_{M_{\mathrm{rest}}}^{-1}\big) \ne 0, \quad R\big(c_U^{-1}\big) = 0. \tag{4.2}
-  ```
+  $`\displaystyle R\big(Z,\, c_{M_{\mathrm{rest}}}^{-1}\big) = \sum_{k=0}^d A_k\big(c_{M_{\mathrm{rest}}}^{-1}\big)\, Z^k, \qquad d \ge 1, \quad A_d\big(c_{M_{\mathrm{rest}}}^{-1}\big) \ne 0, \quad R\big(c_U^{-1}\big) = 0. \qquad (4.2)`$
 
 ### Step 2: Frobenius Weight-Gap Separation via the Period Orbit Bound
 
 Apply **Theorem 7.3 (Period Orbit Bound)** of OpenAI's *Monodromy and algebraic relations among periods* to the compatibly presented system <i>U</i> over <i>K</i> = ℚ(<i>i</i>): the identity component $`G_2(U)^\circ \subset \mathrm{GL}(U_{\text{ét}})`$ of the Zariski closure of the <i>G</i><sub><i>K</i></sub>-image descends in Betti coordinates to a connected ℚ-algebraic group $`G \subset \mathrm{GL}(U_B)`$, and
 ```math
-R\big(g \cdot c_U^{-1}\big) = 0 \qquad \text{for all } g \in G(\mathbb{C}). \tag{4.3}
+R\big(g \cdot c_U^{-1}\big) = 0 \qquad \text{for all } g \in G(\mathbb{C}). \qquad (4.3)
 ```
 Because <i>G</i> preserves the direct sum $`U_B = E_{m, B} \oplus M_{\mathrm{rest}, B}`$, we have ℚ-algebraic projections $`\pi_1: G \to \mathrm{GL}(E_{m, B})`$ and $`\pi_2: G \to \mathrm{GL}(M_{\mathrm{rest}, B})`$.
 
@@ -434,9 +412,7 @@ Choose a prime $`\mathfrak{p}`$ of <i>K</i> = ℚ(<i>i</i>) of residue character
 By multiplicative Jordan decomposition in the linear algebraic group $`G_2(U)^\circ`$ over ℚ<sub>2</sub> (Borel, *Linear Algebraic Groups*, §4.4), the semisimple part $`\gamma^{\mathrm{ss}}`$ lies in $`G_2(U)^\circ(\mathbb{Q}_2)`$ and has the same eigenvalues as $`F_{\mathfrak{p}}^s`$ on every representation of $`G_2(U)^\circ`$. Let $`T_{\mathrm{ad}} := \mathrm{Ad}(\gamma^{\mathrm{ss}})`$ act on $`\mathrm{Lie}(G_2(U)^\circ)`$; it commutes with $`d\pi_1: \mathrm{Lie}(G_2(U)^\circ) \to \mathrm{Lie}(G_2(E_m)^\circ)`$ and $`d\pi_2: \mathrm{Lie}(G_2(U)^\circ) \to \mathrm{End}(M_{\mathrm{rest}, \text{ét}})`$.
 
 1. **Zero $`q^{-m}`$-eigenspace on $`\mathrm{End}(M_{\mathrm{rest}, \text{ét}})`$:** Fix any embedding $`\iota: \overline{\mathbb{Q}}_2 \hookrightarrow \mathbb{C}`$. Every eigenvalue $`\alpha`$ of $`\gamma^{\mathrm{ss}}`$ on $`M_{\mathrm{rest}, \text{ét}}`$ satisfies $`|\iota(\alpha)| = q^{w/2}`$ for some integer $`w \in \lbrace2, 3, \dots, 2n + 2\rbrace`$. Hence every eigenvalue $`\alpha / \beta`$ of $`\mathrm{Ad}(\gamma^{\mathrm{ss}})`$ on $`\mathrm{End}(M_{\mathrm{rest}, \text{ét}})`$ satisfies
-   ```math
-   \left|\iota\!\left(\frac{\alpha}{\beta}\right)\right| = q^{(w_1 - w_2)/2} \ge q^{\frac{2 - (2n + 2)}{2}} = q^{-n} > q^{-(n+1)} = q^{-m}. \tag{4.4}
-   ```
+   $`\displaystyle \left|\iota\!\left(\frac{\alpha}{\beta}\right)\right| = q^{(w_1 - w_2)/2} \ge q^{\frac{2 - (2n + 2)}{2}} = q^{-n} > q^{-(n+1)} = q^{-m}. \qquad (4.4)`$
    Thus the $`q^{-m}`$-eigenspace of $`\mathrm{Ad}(\gamma^{\mathrm{ss}})`$ on $`\mathrm{End}(M_{\mathrm{rest}, \text{ét}})`$ is $`\lbrace0\rbrace`$. (This uses only the eigenvalues of $`\gamma^{\mathrm{ss}}`$, requiring no semisimplicity conjecture on <i>G</i><sub><i>K</i></sub>.)
 2. **Lift of <i>X</i><sub>0</sub> from <i>E</i><sub><i>m</i></sub>:** Since $`\pi_1: G_2(U)^\circ \twoheadrightarrow G_2(E_m)^\circ`$ is surjective in characteristic 0, $`d\pi_1`$ is surjective and $`T_{\mathrm{ad}}`$-equivariant. On $`E_{m,\text{ét}}`$, $`\gamma^{\mathrm{ss}}`$ acts in an adapted basis as $`\mathrm{diag}(1, q^m)`$, so $`X_0 = \begin{pmatrix} 0 & 1 \cr 0 & 0 \end{pmatrix} \in \mathrm{Lie}(G_2(E_m)^\circ)`$ (Proposition 3.2(3)) satisfies $`\mathrm{Ad}(\gamma^{\mathrm{ss}})(X_0) = q^{-m} X_0`$. Because $`T_{\mathrm{ad}}`$ is semisimple, $`d\pi_1`$ surjects the $`q^{-m}`$-eigenspace of $`\mathrm{Lie}(G_2(U)^\circ)`$ onto that of $`\mathrm{Lie}(G_2(E_m)^\circ)`$, yielding $`\widetilde{X} \in \mathrm{Lie}(G_2(U)^\circ)`$ with $`T_{\mathrm{ad}}(\widetilde{X}) = q^{-m}\widetilde{X}`$ and $`d\pi_1(\widetilde{X}) = X_0`$.
 3. **Vanishing on $`M_{\mathrm{rest}}`$:** By $`T_{\mathrm{ad}}`$-equivariance of $`d\pi_2`$ and (4.4), $`d\pi_2(\widetilde{X}) = 0`$.
